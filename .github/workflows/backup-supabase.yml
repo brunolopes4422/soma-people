@@ -1,0 +1,73 @@
+name: Backup Supabase (diário)
+
+on:
+  schedule:
+    - cron: '30 5 * * *'      # 02:30 no horário de Brasília
+  workflow_dispatch:           # permite rodar manualmente na aba Actions
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backup-supabase
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+      # Destino extra (opcional): qualquer storage compatível com S3 (Cloudflare R2, Backblaze B2...)
+      S3_ENDPOINT: ${{ secrets.BACKUP_S3_ENDPOINT }}
+      S3_BUCKET: ${{ secrets.BACKUP_S3_BUCKET }}
+      S3_KEY_ID: ${{ secrets.BACKUP_S3_KEY_ID }}
+      S3_SECRET: ${{ secrets.BACKUP_S3_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Conferir segredos
+        run: |
+          [ -n "$DB_URL" ] || { echo "::error::Secret SUPABASE_DB_URL não configurado"; exit 1; }
+          [ -n "$BACKUP_PASSPHRASE" ] || { echo "::error::Secret BACKUP_PASSPHRASE não configurado"; exit 1; }
+
+      - name: Instalar cliente PostgreSQL da mesma versão do servidor
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq curl ca-certificates postgresql-client
+          VER_NUM="$(psql "$DB_URL" -Atc 'show server_version_num')"
+          MAJOR=$(( VER_NUM / 10000 ))
+          echo "Servidor PostgreSQL: $MAJOR"
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl -sSf -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc
+          . /etc/os-release
+          echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt ${VERSION_CODENAME}-pgdg main" | sudo tee /etc/apt/sources.list.d/pgdg.list >/dev/null
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq "postgresql-client-$MAJOR"
+          echo "/usr/lib/postgresql/$MAJOR/bin" >> "$GITHUB_PATH"
+
+      - name: Gerar backup criptografado
+        run: bash scripts/backup-supabase.sh
+        env:
+          OUT_DIR: backup-out
+
+      - name: Guardar no GitHub (30 dias)
+        uses: actions/upload-artifact@v4
+        with:
+          name: soma-backup-${{ github.run_id }}
+          path: backup-out/
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Copiar para o storage externo (se configurado)
+        if: ${{ env.S3_ENDPOINT != '' && env.S3_BUCKET != '' }}
+        run: |
+          sudo apt-get install -y -qq rclone
+          export RCLONE_CONFIG_DEST_TYPE=s3 RCLONE_CONFIG_DEST_PROVIDER=Other
+          export RCLONE_CONFIG_DEST_ENDPOINT="$S3_ENDPOINT"
+          export RCLONE_CONFIG_DEST_ACCESS_KEY_ID="$S3_KEY_ID"
+          export RCLONE_CONFIG_DEST_SECRET_ACCESS_KEY="$S3_SECRET"
+          rclone copy backup-out/ "DEST:${S3_BUCKET}/soma-people/"
+          rclone delete "DEST:${S3_BUCKET}/soma-people/" --min-age 90d
+          echo "Cópia externa concluída (retenção de 90 dias)."
