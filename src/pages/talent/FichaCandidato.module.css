@@ -1,0 +1,538 @@
+.page { max-width: 860px; }
+
+.voltar { font-size: 12px; color: var(--text-3); background: none; border: none; cursor: pointer; padding: 0; margin-bottom: 1rem; font-family: var(--font); transition: color 0.12s; }
+.voltar:hover { color: var(--text); }
+
+.cabecalho { display: flex; align-items: flex-start; gap: 1rem; background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1rem; }
+
+.avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--purple-bg); color: var(--purple); display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 600; flex-shrink: 0; }
+
+.cabecalhoInfo { flex: 1; }
+.nome { font-size: 19px; font-weight: 500; color: var(--text); }
+.meta { font-size: 12px; color: var(--text-3); margin-top: 3px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 100px; border: 0.5px solid var(--border); color: var(--text-3); background: var(--bg); }
+.score_alto  { background: var(--green-bg); color: var(--green); border-color: transparent; }
+.score_medio { background: var(--amber-bg); color: var(--amber); border-color: transparent; }
+.score_baixo { background: var(--red-bg);   color: var(--red);   border-color: transparent; }
+
+.acoesCabecalho { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
+.btnPDF { padding: 7px 14px; background: var(--bg); border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 12px; color: var(--text-2); font-family: var(--font); cursor: pointer; white-space: nowrap; transition: all 0.12s; }
+.btnPDF:hover { background: var(--surface); color: var(--text); }
+.btnContratar { padding: 7px 14px; background: var(--green-bg); border: 0.5px solid rgba(29,111,74,0.3); border-radius: var(--radius-sm); font-size: 12px; color: var(--green); font-family: var(--font); cursor: pointer; font-weight: 500; white-space: nowrap; transition: all 0.12s; }
+.btnContratar:hover { background: rgba(29,111,74,0.2); }
+
+/* Funil */
+.funil { display: flex; gap: 4px; margin-bottom: 1rem; flex-wrap: wrap; }
+.etapa { padding: 6px 14px; border: 0.5px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); font-size: 12px; color: var(--text-2); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.etapa:hover { background: var(--bg); color: var(--text); }
+.etapaAtiva_purple { background: var(--purple-bg); color: var(--purple); border-color: rgba(139,92,246,0.3); font-weight: 500; }
+.etapaAtiva_blue   { background: rgba(59,130,246,0.12); color: #60a5fa; border-color: rgba(59,130,246,0.3); font-weight: 500; }
+.etapaAtiva_amber  { background: var(--amber-bg); color: var(--amber); border-color: rgba(193,125,16,0.3); font-weight: 500; }
+.etapaAtiva_green  { background: var(--green-bg); color: var(--green); border-color: rgba(29,111,74,0.3); font-weight: 500; }
+.etapaAtiva_red    { background: var(--red-bg);   color: var(--red);   border-color: rgba(192,48,48,0.3); font-weight: 500; }
+
+/* Abas */
+.abas { display: flex; gap: 2px; border-bottom: 0.5px solid var(--border); margin-bottom: 1rem; }
+.aba { padding: 8px 14px; background: none; border: none; border-bottom: 2px solid transparent; font-size: 13px; color: var(--text-3); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.aba:hover { color: var(--text-2); }
+.abaAtiva { color: var(--text); border-bottom-color: var(--accent); font-weight: 500; }
+
+/* Conteúdo */
+.conteudo { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); }
+.secao { padding: 1.25rem; display: flex; flex-direction: column; gap: 12px; }
+.secaoTitulo { font-size: 11px; font-weight: 500; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.campo { display: flex; flex-direction: column; gap: 4px; }
+.campo label { font-size: 11px; font-weight: 500; color: var(--text-2); }
+.campo input, .campo select, .campo textarea { padding: 8px 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--bg); font-family: var(--font); outline: none; resize: vertical; transition: border-color 0.15s; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { border-color: var(--accent); }
+.campoValor { font-size: 13px; color: var(--text); padding: 4px 0; }
+
+.skillRow { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.skillLabel { font-size: 12px; color: var(--text-2); width: 100px; flex-shrink: 0; }
+.slider { flex: 1; }
+.skillVal { font-size: 12px; color: var(--text-2); width: 28px; text-align: right; font-family: var(--mono); }
+
+.acoes { display: flex; gap: 8px; padding-top: 0.5rem; border-top: 0.5px solid var(--border); }
+.btnSalvar { padding: 9px 18px; background: var(--accent); color: var(--accent-fg); border: none; border-radius: var(--radius-sm); font-size: 13px; font-weight: 500; font-family: var(--font); cursor: pointer; transition: opacity 0.15s; }
+.btnSalvar:hover:not(:disabled) { opacity: 0.85; }
+.btnSalvar:disabled { opacity: 0.5; cursor: not-allowed; }
+.btnIA { padding: 9px 16px; background: var(--purple-bg); border: 0.5px solid rgba(139,92,246,0.3); border-radius: var(--radius-sm); font-size: 13px; color: var(--purple); font-family: var(--font); cursor: pointer; font-weight: 500; }
+.btnIA:hover:not(:disabled) { background: rgba(139,92,246,0.18); }
+.btnIA:disabled { opacity: 0.5; cursor: not-allowed; }
+.btnCancelar { padding: 9px 16px; background: none; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer; }
+
+/* Respostas */
+.respostaItem { background: var(--bg); border-radius: var(--radius-sm); padding: 10px 12px; border: 0.5px solid var(--border); }
+.respostaLabel { display: block; font-size: 10px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+.respostaTexto { font-size: 13px; color: var(--text-2); line-height: 1.6; }
+
+/* Contatos */
+.contatosList { display: flex; flex-direction: column; gap: 8px; }
+.contatoItem { background: var(--bg); border-radius: var(--radius-sm); padding: 10px 12px; border: 0.5px solid var(--border); }
+.contatoHeader { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.contatoAutor { font-size: 12px; font-weight: 500; color: var(--text); }
+.contatoData  { font-size: 11px; color: var(--text-3); }
+.contatoTexto { font-size: 13px; color: var(--text-2); line-height: 1.55; }
+.novoContato  { display: flex; flex-direction: column; gap: 8px; padding-top: 0.5rem; border-top: 0.5px solid var(--border); }
+.contatoInput { padding: 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--bg); font-family: var(--font); outline: none; resize: vertical; }
+.contatoInput:focus { border-color: var(--accent); }
+
+/* Modal */
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); display: flex; align-items: center; justify-content: center; z-index: 100; }
+.modal { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 12px; }
+.modalTitulo { font-size: 16px; font-weight: 500; color: var(--text); }
+.modalDesc   { font-size: 13px; color: var(--text-3); line-height: 1.5; }
+.modalAcoes  { display: flex; gap: 8px; }
+
+.vazio { font-size: 13px; color: var(--text-3); font-style: italic; padding: 0.5rem 0; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Aba formulários */
+.formulariosGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formularioCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.12s;
+  font-family: var(--font);
+  width: 100%;
+}
+.formularioCard:hover:not(:disabled) { border-color: var(--accent); background: rgba(91,91,214,0.05); }
+.formularioCard:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.formularioTitulo { font-size: 13px; color: var(--text); font-weight: 500; }
+.formularioBtnGerar { font-size: 12px; color: var(--accent); }
+
+.divisorSec { border: none; border-top: 0.5px solid var(--border); margin: 0.5rem 0; }
+
+.convitesList { display: flex; flex-direction: column; gap: 8px; }
+.conviteItem  { background: var(--bg); border: 0.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.conviteInfo  { display: flex; align-items: center; gap: 10px; flex: 1; flex-wrap: wrap; }
+.conviteTitulo { font-size: 13px; font-weight: 500; color: var(--text); }
+.conviteStatus { font-size: 10px; padding: 2px 7px; border-radius: 100px; font-weight: 500; }
+.conv_pendente  { background: var(--amber-bg); color: var(--amber); }
+.conv_respondido{ background: var(--green-bg);  color: var(--green); }
+.conv_expirado  { background: var(--red-bg);    color: var(--red);   }
+.conviteData   { font-size: 11px; color: var(--text-3); }
+.conviteAcoes  { flex-shrink: 0; }
+.conviteRespondido { font-size: 12px; color: var(--green); }
+.btnCopiarLink { padding: 5px 12px; background: var(--surface); border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 12px; color: var(--text-2); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.btnCopiarLink:hover { background: var(--bg); color: var(--text); }
+.linkCopiado { background: var(--green-bg); color: var(--green); border-color: transparent; }
+
+/* Comportamental */
+.tagComportamental { background: rgba(109,40,217,0.10); color: #6D28D9; border-color: transparent; }
+.semComportamental {
+  background: var(--bg); border: 0.5px dashed var(--border-md);
+  border-radius: var(--radius-sm); padding: 1.25rem;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.semComportamental p { font-size: 13px; color: var(--text-3); line-height: 1.6; }
+
+.testeBox { background: var(--bg); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; display: flex; flex-direction: column; gap: 10px; }
+.testeTitulo { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: var(--text); }
+.testePerfilTag    { margin-left: auto; font-size: 12px; padding: 3px 10px; border-radius: 100px; background: rgba(59,130,246,0.12); color: #3b82f6; font-weight: 500; }
+.testePerfilTagEnea { margin-left: auto; font-size: 12px; padding: 3px 10px; border-radius: 100px; background: rgba(109,40,217,0.10); color: #6D28D9; font-weight: 500; }
+.testeSecundario { font-size: 12px; color: var(--text-3); }
+.testeDesc { font-size: 13px; color: var(--text-2); line-height: 1.65; }
+.testeColunas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.testeSubtitulo { font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+.chipRow { display: flex; flex-wrap: wrap; gap: 5px; }
+.chipVerde { font-size: 11px; padding: 2px 8px; border-radius: 100px; background: var(--green-bg); color: var(--green); }
+.chipAmbar { font-size: 11px; padding: 2px 8px; border-radius: 100px; background: var(--amber-bg); color: var(--amber); }
+.recBox { background: var(--surface); border-radius: var(--radius-sm); padding: 10px 12px; border: 0.5px solid var(--border); }
+.recLabel { font-size: 10px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 4px; }
+.recTexto { font-size: 13px; color: var(--text-2); line-height: 1.55; }
+
+/* Score Info */
+.scoreInfoWrap  { position: relative; display: inline-flex; align-items: center; }
+.scoreInfoBtn   { font-size: 12px; cursor: pointer; opacity: 0.6; margin-left: 4px; transition: opacity 0.12s; }
+.scoreInfoBtn:hover { opacity: 1; }
+
+.scorePopover {
+  position: absolute; bottom: calc(100% + 8px); left: 50%;
+  transform: translateX(-50%);
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 12px;
+  width: 220px; z-index: 50;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.scorePopoverHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12px; color: var(--text);
+}
+.scorePopoverClose { background: none; border: none; font-size: 12px; color: var(--text-3); cursor: pointer; }
+.scorePopoverDesc  { font-size: 11px; color: var(--text-3); }
+.scorePopoverLegenda { display: flex; flex-direction: column; gap: 4px; }
+.scorePopoverItem  { display: flex; align-items: center; gap: 8px; }
+.scorePopoverRange { font-size: 11px; font-weight: 600; color: var(--text-2); width: 36px; flex-shrink: 0; }
+.scorePopoverLabel { font-size: 11px; color: var(--text-3); }
+
+/* Skills 0-10 */
+.skillsHeader { display: flex; align-items: center; gap: 8px; }
+.num_alto  { color: var(--green); }
+.num_medio { color: var(--amber); }
+.num_baixo { color: var(--red);   }
+.num_zero  { color: var(--text-3); }
+
+/* Legenda skills */
+.legendaSkills {
+  background: var(--bg); border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px 14px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.legendaTitulo { font-size: 11px; font-weight: 500; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.legendaItens  { display: flex; gap: 12px; flex-wrap: wrap; }
+.legendaItem   { display: flex; align-items: center; gap: 5px; }
+.legendaPonto  { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.legendaRange  { font-size: 11px; font-weight: 600; color: var(--text-2); }
+.legendaLabel  { font-size: 11px; color: var(--text-3); }
+
+/* Análise completa */
+.tagAnalise { background: rgba(37,99,235,0.10); color: #2563EB; border-color: transparent; font-size: 11px; padding: 2px 8px; border-radius: 100px; }
+
+.analiseVazia {
+  background: var(--bg); border: 0.5px dashed var(--accent-border);
+  border-radius: var(--radius-lg); padding: 2rem;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 12px; text-align: center;
+}
+.analiseVaziaTitulo { font-size: 16px; font-weight: 600; color: var(--text); }
+.analiseVaziaDesc   { font-size: 13px; color: var(--text-2); line-height: 1.6; max-width: 460px; }
+.analiseVaziaItens  { display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.analiseVaziaItens span { font-size: 13px; color: var(--text-2); }
+.btnGerarAnalise {
+  padding: 11px 28px; background: var(--soma-blue); color: #fff;
+  border: none; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 500; font-family: var(--font);
+  cursor: pointer; transition: opacity 0.15s; margin-top: 4px;
+}
+.btnGerarAnalise:hover:not(:disabled) { opacity: 0.85; }
+.btnGerarAnalise:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.analiseConteudo { display: flex; flex-direction: column; gap: 12px; }
+.analiseHeader { display: flex; align-items: center; justify-content: space-between; }
+.analiseTituloPrincipal { font-size: 16px; font-weight: 600; color: var(--text); }
+.btnReanalisar {
+  padding: 6px 14px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm); font-size: 12px; color: var(--text-2);
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnReanalisar:hover:not(:disabled) { background: var(--bg); }
+.btnReanalisar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.analiseResumo {
+  background: var(--accent-bg); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 12px 16px; display: flex; flex-direction: column; gap: 6px;
+}
+.analiseGrid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.analiseBox {
+  background: var(--bg); border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm); padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.analiseSecTitulo { font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.analiseTexto   { font-size: 13px; color: var(--text-2); line-height: 1.65; }
+.analiseTextoSm { font-size: 12px; color: var(--text-2); line-height: 1.6; }
+
+.fitHeader { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fitArea   { font-size: 13px; font-weight: 500; color: var(--text); }
+.fitBadge  { font-size: 11px; padding: 2px 10px; border-radius: 100px; font-weight: 600; }
+.fit_green { background: var(--green-bg); color: var(--green); }
+.fit_amber { background: var(--amber-bg); color: var(--amber); }
+.fit_red   { background: var(--red-bg);   color: var(--red);   }
+
+.decisaoBadge { font-size: 12px; padding: 4px 12px; border-radius: 100px; font-weight: 600; align-self: flex-start; }
+.decisao_green { background: var(--green-bg); color: var(--green); }
+.decisao_amber { background: var(--amber-bg); color: var(--amber); }
+.decisao_red   { background: var(--red-bg);   color: var(--red);   }
+
+.proximosPasso { font-size: 12px; color: var(--text-3); line-height: 1.5; border-top: 0.5px solid var(--border); padding-top: 8px; }
+
+.chipCol { display: flex; flex-direction: column; gap: 5px; }
+.chipVermelho { font-size: 11px; padding: 3px 8px; border-radius: 100px; background: var(--red-bg); color: var(--red); align-self: flex-start; }
+.chipAzul { font-size: 11px; padding: 3px 8px; border-radius: 100px; background: var(--blue-bg); color: var(--blue); align-self: flex-start; }
+
+.infoItem { display: flex; flex-direction: column; gap: 3px; padding: 8px 10px; background: var(--surface); border-radius: var(--radius-sm); border: 0.5px solid var(--border); }
+.infoLabel { font-size: 10px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.infoValor { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+
+/* Legenda skills */
+.legendaSkills { background: var(--bg); border: 0.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; }
+.legendaTitulo { font-size: 11px; font-weight: 500; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.legendaItens  { display: flex; gap: 12px; flex-wrap: wrap; }
+.legendaItem   { display: flex; align-items: center; gap: 5px; }
+.legendaPonto  { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.legendaRange  { font-size: 11px; font-weight: 600; color: var(--text-2); }
+.legendaLabel  { font-size: 11px; color: var(--text-3); }
+
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO FichaCandidato.module.css
+   Painel DISC visual + Fit por função
+   ════════════════════════════════════════════════════ */
+
+.discPainel {
+  background: var(--surface, #fff);
+  border: 0.5px solid var(--border, #E8E4DE);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.discPainelHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px;
+}
+.discPainelTitulo { font-size: 15px; font-weight: 600; color: var(--text, #2A2A2A); }
+.discPainelPred   { font-size: 13px; color: var(--text-2, #6B655C); }
+
+/* Barras D I S C */
+.discBarras { display: flex; flex-direction: column; gap: 10px; }
+.discBarraRow { display: flex; align-items: center; gap: 10px; }
+.discBarraLetra { font-size: 16px; font-weight: 700; width: 18px; flex-shrink: 0; text-align: center; }
+.discBarraNome  { font-size: 12px; color: var(--text-2, #6B655C); width: 92px; flex-shrink: 0; }
+.discBarraTrilho { flex: 1; height: 10px; background: var(--bg, #F5F4F2); border-radius: 100px; overflow: hidden; }
+.discBarraFill   { height: 100%; border-radius: 100px; transition: width 0.5s ease; }
+.discBarraPct    { font-size: 13px; font-weight: 600; color: var(--text, #2A2A2A); width: 40px; text-align: right; flex-shrink: 0; }
+
+/* Traits (o que cada letra representa) */
+.discTraits {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  background: var(--bg, #F7F5F2); border-radius: 10px; padding: 12px;
+}
+.discTraitItem { display: flex; align-items: flex-start; gap: 8px; }
+.discTraitLetra {
+  width: 20px; height: 20px; border-radius: 50%; color: #fff;
+  font-size: 11px; font-weight: 700; display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0;
+}
+.discTraitTexto { font-size: 11px; color: var(--text-2, #6B655C); line-height: 1.45; }
+
+/* Fit com a função */
+.fitBox {
+  background: var(--bg, #F7F5F2);
+  border-radius: 10px; padding: 14px;
+  border-left: 3px solid var(--accent, #C9A84C);
+}
+.fitHeaderDisc {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 6px;
+}
+.fitTitulo { font-size: 14px; font-weight: 600; color: var(--text, #2A2A2A); }
+.fitPctBadge { font-size: 13px; font-weight: 700; padding: 3px 12px; border-radius: 100px; }
+.fitLeitura { font-size: 13px; color: var(--text-2, #6B655C); line-height: 1.6; margin: 0; }
+
+.fitAlto  { background: rgba(26,122,74,0.12);  color: #1A7A4A; }
+.fitMedio { background: rgba(176,125,32,0.12); color: #B07D20; }
+.fitBaixo { background: rgba(192,48,48,0.12);  color: #C03030; }
+
+/* Sugestões de função */
+.sugestoesBox { display: flex; flex-direction: column; gap: 8px; }
+.sugestoesTitulo { font-size: 11px; font-weight: 600; color: var(--text-3, #8C8680); text-transform: uppercase; letter-spacing: 0.05em; }
+.sugestoesGrid { display: flex; gap: 8px; flex-wrap: wrap; }
+.sugestaoCard {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface, #fff); border: 0.5px solid var(--border, #E8E4DE);
+  border-radius: 100px; padding: 5px 12px;
+}
+.sugestaoNome { font-size: 12px; color: var(--text, #2A2A2A); }
+.sugestaoFit  { font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 100px; }
+
+@media (max-width: 480px) {
+  .discTraits { grid-template-columns: 1fr; }
+  .discBarraNome { width: 70px; font-size: 11px; }
+}
+
+/* ── COLE NO FINAL de src/pages/talent/FichaCandidato.module.css ── */
+
+/* Setor que a PRÓPRIA PESSOA escolheu (destaque dourado) */
+.cargoPretendido {
+  display: inline-block; margin: 4px 6px 2px 0;
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+
+/* Sugestão da IA/RH (discreta) */
+.areaIndicadaIA {
+  display: inline-block; margin: 4px 0 2px;
+  font-size: 12px; color: var(--text-3);
+}
+
+/* ── COLE NO FINAL de src/pages/talent/FichaCandidato.module.css ── */
+
+/* Setor que a PRÓPRIA PESSOA escolheu (destaque dourado) */
+.cargoPretendido {
+  display: inline-block; margin: 4px 6px 2px 0;
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+
+/* Sugestão da IA/RH (discreta) */
+.areaIndicadaIA {
+  display: inline-block; margin: 4px 0 2px;
+  font-size: 12px; color: var(--text-3);
+}
+
+/* ── Histórico de contato: melhor leitura ────────────── */
+.contatoTexto {
+  white-space: pre-wrap;   /* preserva quebras de linha/parágrafos */
+  word-break: break-word;
+  line-height: 1.7;
+}
+.contatoItem { padding: 14px 16px; }
+
+/* Ajustes mobile da ficha do candidato */
+@media (max-width: 640px) {
+  .contatoTexto { font-size: 14px; }
+}
+
+/* ── Ações de editar/excluir contato ─────────────────── */
+.contatoAcoes { display: flex; align-items: center; gap: 8px; }
+.contatoBtn {
+  border: none; background: transparent; cursor: pointer;
+  font-size: 13px; padding: 3px 6px; border-radius: 6px; opacity: 0.6; transition: all 0.12s;
+}
+.contatoBtn:hover { opacity: 1; background: rgba(0,0,0,0.05); }
+
+.contatoEdicao { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.contatoEdicaoBtns { display: flex; gap: 8px; }
+.btnCancelar {
+  padding: 7px 16px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+.btnCancelar:hover { background: var(--bg); }
+
+/* ── COLE NO FINAL de src/pages/talent/FichaCandidato.module.css ── */
+
+/* Setor que a PRÓPRIA PESSOA escolheu (destaque dourado) */
+.cargoPretendido {
+  display: inline-block; margin: 4px 6px 2px 0;
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+
+/* Sugestão da IA/RH (discreta) */
+.areaIndicadaIA {
+  display: inline-block; margin: 4px 0 2px;
+  font-size: 12px; color: var(--text-3);
+}
+
+/* ── Histórico de contato: melhor leitura ────────────── */
+.contatoTexto {
+  white-space: pre-wrap;   /* preserva quebras de linha/parágrafos */
+  word-break: break-word;
+  line-height: 1.7;
+}
+.contatoItem { padding: 14px 16px; }
+
+/* Ajustes mobile da ficha do candidato */
+@media (max-width: 640px) {
+  .contatoTexto { font-size: 14px; }
+}
+
+/* ── Ações de editar/excluir contato ─────────────────── */
+.contatoAcoes { display: flex; align-items: center; gap: 8px; }
+.contatoBtn {
+  border: none; background: transparent; cursor: pointer;
+  font-size: 13px; padding: 3px 6px; border-radius: 6px; opacity: 0.6; transition: all 0.12s;
+}
+.contatoBtn:hover { opacity: 1; background: rgba(0,0,0,0.05); }
+
+.contatoEdicao { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.contatoEdicaoBtns { display: flex; gap: 8px; }
+.btnCancelar {
+  padding: 7px 16px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+.btnCancelar:hover { background: var(--bg); }
+
+/* ── Botão Jovem Aprendiz no funil da ficha ──────────── */
+.etapaAprendiz {
+  background: #EEF2FB !important;
+  color: #2563EB !important;
+  border-color: #2563EB !important;
+}
+
+/* ── COLE NO FINAL de src/pages/talent/FichaCandidato.module.css ── */
+
+/* Setor que a PRÓPRIA PESSOA escolheu (destaque dourado) */
+.cargoPretendido {
+  display: inline-block; margin: 4px 6px 2px 0;
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+
+/* Sugestão da IA/RH (discreta) */
+.areaIndicadaIA {
+  display: inline-block; margin: 4px 0 2px;
+  font-size: 12px; color: var(--text-3);
+}
+
+/* ── Histórico de contato: melhor leitura ────────────── */
+.contatoTexto {
+  white-space: pre-wrap;   /* preserva quebras de linha/parágrafos */
+  word-break: break-word;
+  line-height: 1.7;
+}
+.contatoItem { padding: 14px 16px; }
+
+/* Ajustes mobile da ficha do candidato */
+@media (max-width: 640px) {
+  .contatoTexto { font-size: 14px; }
+}
+
+/* ── Ações de editar/excluir contato ─────────────────── */
+.contatoAcoes { display: flex; align-items: center; gap: 8px; }
+.contatoBtn {
+  border: none; background: transparent; cursor: pointer;
+  font-size: 13px; padding: 3px 6px; border-radius: 6px; opacity: 0.6; transition: all 0.12s;
+}
+.contatoBtn:hover { opacity: 1; background: rgba(0,0,0,0.05); }
+
+.contatoEdicao { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.contatoEdicaoBtns { display: flex; gap: 8px; }
+.btnCancelar {
+  padding: 7px 16px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+.btnCancelar:hover { background: var(--bg); }
+
+/* ── Botão Jovem Aprendiz no funil da ficha ──────────── */
+.etapaAprendiz {
+  background: #EEF2FB !important;
+  color: #2563EB !important;
+  border-color: #2563EB !important;
+}
+
+/* ── Eneagrama faltando: bloco de recuperação ────────── */
+.testeBoxFaltante {
+  background: #FFF8EC; border: 0.5px solid #F0D9A8; border-radius: 12px;
+  padding: 16px 18px; margin-top: 12px;
+}
+.faltanteTitulo { font-size: 14px; font-weight: 600; color: #9A6B0F; margin-bottom: 6px; }
+.faltanteTexto { font-size: 13px; color: var(--text-2); line-height: 1.5; margin-bottom: 12px; }
+.btnRecuperar {
+  padding: 9px 18px; background: #1E2B4A; color: #fff; border: none;
+  border-radius: 8px; font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer;
+}
+.btnRecuperar:hover { background: #2A3B63; }
+.btnRecuperar:disabled { opacity: 0.6; cursor: not-allowed; }
+.faltanteErro { font-size: 12px; color: #C03030; margin-top: 8px; }

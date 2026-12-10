@@ -1,0 +1,54 @@
+.page { min-height: 100vh; background: #F5F4F2; padding: 30px 16px; font-family: 'Inter', sans-serif; }
+.container { max-width: 640px; margin: 0 auto; }
+.logo { height: 40px; display: block; margin: 0 auto 24px; }
+
+.titulo { font-size: 24px; font-weight: 700; color: #1E2B4A; text-align: center; }
+.subtitulo { font-size: 14px; color: #6B655C; text-align: center; margin: 8px 0 24px; line-height: 1.6; }
+
+.card { background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+.secaoTitulo { font-size: 12px; font-weight: 600; color: #C9A84C; text-transform: uppercase; letter-spacing: 0.05em; margin: 22px 0 12px; }
+.secaoTitulo:first-child { margin-top: 0; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.campo { display: flex; flex-direction: column; gap: 5px; }
+.campoFull { grid-column: 1 / -1; }
+.campo label { font-size: 12px; color: #6B655C; font-weight: 500; }
+.campo input, .campo select {
+  padding: 10px 12px; border: 0.5px solid #E0DCD4; border-radius: 10px;
+  font-size: 14px; font-family: inherit; color: #2A2A2A; background: #fff; outline: none;
+}
+.campo input:focus, .campo select:focus { border-color: #C9A84C; }
+
+.lgpdBox { margin-top: 24px; padding: 16px; background: #F7F5F2; border-radius: 12px; }
+.lgpdTexto { font-size: 12px; color: #6B655C; line-height: 1.6; margin-bottom: 12px; }
+.lgpdCheck { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+.lgpdCheck input { margin-top: 2px; }
+.lgpdCheck span { font-size: 13px; color: #2A2A2A; }
+
+.erro { color: #C03030; font-size: 13px; margin: 14px 0 0; }
+
+.btnEnviar {
+  width: 100%; margin-top: 20px; padding: 14px;
+  background: #C9A84C; color: #fff; border: none; border-radius: 12px;
+  font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit;
+}
+.btnEnviar:hover:not(:disabled) { background: #B8973D; }
+.btnEnviar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.rodape { font-size: 11px; color: #8C8680; text-align: center; margin-top: 20px; }
+
+/* Telas de aviso */
+.aviso { background: #fff; border-radius: 16px; padding: 40px 28px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+.avisoIcon { font-size: 40px; }
+.sucessoIcon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; border-radius: 50%; background: #1A7A4A; color: #fff; font-size: 28px;
+}
+.avisoTitulo { font-size: 20px; font-weight: 600; color: #1E2B4A; margin: 16px 0 8px; }
+.avisoTexto { font-size: 14px; color: #6B655C; line-height: 1.6; }
+.info { text-align: center; color: #8C8680; padding: 40px; }
+
+@media (max-width: 540px) {
+  .grid2 { grid-template-columns: 1fr; }
+  .card { padding: 20px; }
+}

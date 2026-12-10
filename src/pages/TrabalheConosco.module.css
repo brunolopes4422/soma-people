@@ -1,0 +1,351 @@
+/* ═══════════════════════════════════════════════
+   TRABALHE CONOSCO — Mobile First
+   ═══════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+.page {
+  min-height: 100vh; min-height: 100dvh;
+  background: #F5F4F2;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 1.5rem 1rem 5rem;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.container {
+  width: 100%; max-width: 540px;
+  display: flex; flex-direction: column; gap: 1.25rem;
+}
+
+/* Header */
+.header { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.logo     { height: 44px; width: auto; object-fit: contain; }
+.titulo   { font-size: 22px; font-weight: 700; color: #1A1814; letter-spacing: -0.02em; }
+.subtitulo { font-size: 14px; color: #8C8680; }
+
+/* Steps */
+.steps {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0; padding: 0 0.5rem;
+}
+.step  { display: flex; align-items: center; gap: 6px; }
+.stepBolinha {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: #fff; border: 1.5px solid #D8D4CC;
+  color: #B0AA9F; font-size: 11px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: all 0.2s;
+}
+.stepAtivo .stepBolinha    { background: #C9A84C; border-color: #C9A84C; color: #fff; }
+.stepConcluido .stepBolinha { background: #1A7A4A; border-color: #1A7A4A; color: #fff; }
+.stepLabel { font-size: 11px; color: #B0AA9F; white-space: nowrap; }
+.stepAtivo .stepLabel    { color: #4A4640; font-weight: 500; }
+.stepConcluido .stepLabel { color: #1A7A4A; }
+.stepLinha { width: 28px; height: 2px; background: #D8D4CC; margin: 0 4px; transition: background 0.2s; flex-shrink: 0; }
+.stepLinhaAtiva { background: #1A7A4A; }
+
+/* Progresso */
+.progressoWrap { display: flex; flex-direction: column; gap: 6px; }
+.progressoTexto { font-size: 12px; color: #8C8680; text-align: center; }
+.progressoBar   { height: 4px; background: rgba(0,0,0,0.08); border-radius: 100px; overflow: hidden; }
+.progressoFill  { height: 100%; background: #C9A84C; border-radius: 100px; transition: width 0.3s ease; }
+
+/* Card */
+.card {
+  background: #fff;
+  border: 0.5px solid rgba(0,0,0,0.08);
+  border-radius: 16px; padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 1.25rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+
+.etapaConteudo { display: flex; flex-direction: column; gap: 1rem; }
+.etapaTitulo { font-size: 18px; font-weight: 700; color: #1A1814; }
+.etapaDesc   { font-size: 13px; color: #8C8680; line-height: 1.6; margin-top: -4px; }
+
+/* Campos */
+.campos { display: flex; flex-direction: column; gap: 14px; }
+.campo  { display: flex; flex-direction: column; gap: 6px; }
+.campoLabel { font-size: 13px; font-weight: 500; color: #2A2620; }
+.campoInput {
+  padding: 14px 14px;
+  border: 1.5px solid rgba(0,0,0,0.12);
+  border-radius: 12px; font-size: 16px;
+  color: #1A1814; background: #F9F8F6;
+  font-family: inherit; outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  -webkit-appearance: none; appearance: none;
+}
+.campoInput:focus {
+  border-color: #C9A84C;
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.15);
+  background: #fff;
+}
+
+/* Pergunta */
+.perguntaNum {
+  font-size: 12px; color: #C9A84C; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.obrigatorio { color: #C9A84C; margin-right: 4px; }
+.perguntaTexto { font-size: 18px; font-weight: 700; color: #1A1814; line-height: 1.4; }
+.perguntaInput {
+  padding: 14px; border: 1.5px solid rgba(0,0,0,0.12);
+  border-radius: 12px; font-size: 16px; color: #1A1814;
+  background: #F9F8F6; font-family: inherit; outline: none;
+  resize: none; line-height: 1.6; min-height: 120px;
+  transition: border-color 0.15s; -webkit-appearance: none;
+}
+.perguntaInput:focus { border-color: #C9A84C; background: #fff; }
+
+/* Bolinhas */
+.bolinhas { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.bolinha  { width: 9px; height: 9px; border-radius: 50%; background: rgba(0,0,0,0.10); transition: all 0.2s; }
+.bolinhaAtual     { background: #C9A84C; transform: scale(1.3); }
+.bolinhaRespondida { background: #1A7A4A; }
+
+/* Upload */
+.uploadArea {
+  border: 2px dashed rgba(0,0,0,0.12); border-radius: 14px;
+  padding: 2rem 1rem; display: flex; flex-direction: column;
+  align-items: center; gap: 10px; text-align: center; background: #F9F8F6;
+  transition: border-color 0.15s;
+}
+.uploadArea:hover { border-color: #C9A84C; }
+.uploadIcon  { font-size: 32px; }
+.uploadTexto { font-size: 14px; color: #8C8680; }
+.btnUpload {
+  padding: 12px 24px; background: rgba(201,168,76,0.12);
+  border: 1.5px solid rgba(201,168,76,0.30);
+  border-radius: 10px; font-size: 14px; font-weight: 600;
+  color: #B8973D; cursor: pointer; transition: all 0.15s;
+  display: inline-block;
+}
+.btnUpload:hover { background: rgba(201,168,76,0.20); }
+.arquivoSelecionado {
+  display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+  background: rgba(26,122,74,0.08); border: 1.5px solid rgba(26,122,74,0.25);
+  border-radius: 10px; width: 100%;
+}
+.arquivoIcon { font-size: 22px; }
+.arquivoNome { flex: 1; font-size: 13px; color: #1A7A4A; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.arquivoRemover { background: none; border: none; color: #8C8680; cursor: pointer; font-size: 16px; padding: 4px; }
+
+/* Resumo */
+.resumo { background: #F5F4F2; border-radius: 10px; padding: 12px 14px; }
+.resumoTitulo { font-size: 11px; color: #B0AA9F; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+.resumoItens  { display: flex; flex-direction: column; gap: 6px; }
+.resumoItem   { display: flex; align-items: center; gap: 10px; }
+.resumoLabel  { font-size: 12px; color: #8C8680; width: 80px; flex-shrink: 0; }
+.resumoValor  { font-size: 13px; color: #2A2620; font-weight: 500; }
+
+/* Erro */
+.erro {
+  font-size: 13px; color: #C03030;
+  background: rgba(192,48,48,0.08);
+  padding: 10px 12px; border-radius: 10px;
+}
+
+/* Navegação */
+.navegacao {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 10px; padding-top: 0.5rem;
+  border-top: 0.5px solid rgba(0,0,0,0.06);
+}
+.btnVoltar {
+  padding: 13px 20px; background: none;
+  border: 1.5px solid rgba(0,0,0,0.12);
+  border-radius: 12px; font-size: 15px; color: #8C8680;
+  font-family: inherit; cursor: pointer; transition: all 0.12s;
+  min-height: 50px;
+}
+.btnVoltar:hover { background: #F0EEE9; color: #4A4640; }
+.btnAvancar {
+  padding: 13px 28px; background: #1E2B4A; color: #fff;
+  border: none; border-radius: 12px; font-size: 15px; font-weight: 600;
+  font-family: inherit; cursor: pointer; transition: opacity 0.15s;
+  min-height: 50px; flex: 1; max-width: 220px; margin-left: auto;
+}
+.btnAvancar:hover { opacity: 0.85; }
+.btnEnviar {
+  padding: 13px 28px; background: #C9A84C; color: #1A1814;
+  border: none; border-radius: 12px; font-size: 15px; font-weight: 700;
+  font-family: inherit; cursor: pointer; transition: opacity 0.15s;
+  min-height: 50px; flex: 1; max-width: 220px; margin-left: auto;
+}
+.btnEnviar:hover:not(:disabled) { opacity: 0.85; }
+.btnEnviar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Rodapé */
+.rodape { font-size: 11px; color: #C8C4BC; text-align: center; line-height: 1.6; }
+
+/* Sucesso */
+.sucessoCard {
+  background: #fff; border: 0.5px solid rgba(0,0,0,0.08);
+  border-radius: 20px; padding: 2.5rem 1.5rem;
+  text-align: center; display: flex; flex-direction: column;
+  align-items: center; gap: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-top: 2rem;
+}
+.logoSucesso { height: 36px; width: auto; object-fit: contain; margin-bottom: 0.5rem; }
+.sucessoIcon {
+  width: 60px; height: 60px; border-radius: 50%;
+  background: rgba(26,122,74,0.12); border: 2px solid rgba(26,122,74,0.30);
+  color: #1A7A4A; font-size: 24px;
+  display: flex; align-items: center; justify-content: center;
+}
+.sucessoTitulo { font-size: 22px; font-weight: 700; color: #1A1814; }
+.sucessoTexto  { font-size: 14px; color: #8C8680; line-height: 1.7; max-width: 360px; }
+.sucessoDica   { font-size: 13px; color: #B0AA9F; }
+
+/* ── Mobile específico ──────────────────────────── */
+@media (max-width: 480px) {
+  .page { padding: 1rem 0.75rem 5rem; }
+  .card { padding: 1.25rem; border-radius: 14px; }
+  .titulo { font-size: 20px; }
+  .stepLabel { display: none; }
+  .stepBolinha { width: 26px; height: 26px; }
+  .stepLinha { width: 20px; }
+  .perguntaTexto { font-size: 16px; }
+  .btnAvancar, .btnEnviar { max-width: none; }
+  .campoInput, .perguntaInput { font-size: 16px; } /* evita zoom no iOS */
+}
+
+/* Steps simplificado */
+.stepsSimples {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0; position: relative; padding: 0 1rem;
+}
+.stepSimples { position: relative; z-index: 1; }
+.stepSimplesPonto {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: #D8D4CC; color: #fff;
+  font-size: 10px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+}
+.stepSimplesAtivo .stepSimplesPonto    { background: #C9A84C; transform: scale(1.2); }
+.stepSimplesConcluido .stepSimplesPonto { background: #1A7A4A; }
+.stepProgresso {
+  position: absolute; left: 1rem; top: 50%; transform: translateY(-50%);
+  height: 2px; background: #C9A84C; transition: width 0.3s ease; z-index: 0;
+}
+.stepNome { text-align: center; font-size: 13px; font-weight: 600; color: #4A4640; }
+
+/* LGPD */
+.lgpdBox {
+  background: #F5F4F2; border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px; padding: 1rem;
+  display: flex; flex-direction: column; gap: 10px;
+  max-height: 280px; overflow-y: auto;
+}
+.lgpdTexto { font-size: 13px; color: #4A4640; line-height: 1.65; }
+.lgpdCheck {
+  display: flex; align-items: flex-start; gap: 10px;
+  cursor: pointer; padding: 4px 0;
+}
+.lgpdCheck input { width: 20px; height: 20px; flex-shrink: 0; margin-top: 1px; accent-color: #C9A84C; cursor: pointer; }
+.lgpdCheck span  { font-size: 13px; color: #2A2620; line-height: 1.5; font-weight: 500; }
+
+/* Opções múltipla escolha */
+.opcoes { display: flex; flex-direction: column; gap: 8px; }
+.opcao {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 14px;
+  border: 1.5px solid rgba(0,0,0,0.10);
+  border-radius: 12px; background: #F9F8F6;
+  text-align: left; cursor: pointer;
+  transition: all 0.12s; font-family: inherit; width: 100%;
+}
+.opcao:hover { border-color: #C9A84C; background: rgba(201,168,76,0.04); }
+.opcaoSelecionada { border-color: #C9A84C !important; background: rgba(201,168,76,0.10) !important; }
+.opcaoLetra {
+  min-width: 26px; height: 26px; border-radius: 6px;
+  background: rgba(0,0,0,0.06); color: #8C8680;
+  font-size: 11px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: all 0.12s;
+}
+.opcaoSelecionada .opcaoLetra { background: #C9A84C; color: #fff; }
+.opcaoTexto { font-size: 13px; color: #4A4640; line-height: 1.5; text-align: left; }
+.opcaoSelecionada .opcaoTexto { color: #1A1814; font-weight: 500; }
+
+/* Assinatura sucesso */
+.sucessoAssinatura {
+  font-size: 13px; font-weight: 600; color: #1E2B4A;
+  padding-top: 0.5rem; border-top: 0.5px solid rgba(0,0,0,0.08);
+  width: 100%; text-align: center;
+}
+
+/* Intro testes */
+.introTexto {
+  font-size: 14px; color: #4A4640; line-height: 1.75;
+  background: #F9F8F6; border-radius: 10px; padding: 14px;
+  border: 0.5px solid rgba(0,0,0,0.08);
+}
+.introDica {
+  background: rgba(201,168,76,0.10);
+  border: 0.5px solid rgba(201,168,76,0.25);
+  border-radius: 10px; padding: 12px 14px;
+}
+.introDica p { font-size: 13px; color: #4A4640; line-height: 1.7; }
+
+.headerMensagem {
+  display: flex; flex-direction: column; gap: 8px;
+  background: rgba(201,168,76,0.08);
+  border: 0.5px solid rgba(201,168,76,0.20);
+  border-radius: 12px; padding: 14px 16px;
+  text-align: left; max-width: 480px;
+}
+.headerMensagem p { font-size: 13px; color: #4A4640; line-height: 1.7; }
+.headerCta { font-size: 15px; font-weight: 600; color: #B8973D !important; text-align: center; }
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO TrabalheConosco.module.css
+   (estilos das novas perguntas com "Como responder")
+   ════════════════════════════════════════════════════ */
+
+/* Intro da entrevista (texto de reflexão antes da P1) */
+.entrevistaIntro {
+  background: var(--accent-bg, #FBF7EC);
+  border-left: 3px solid var(--accent, #C9A84C);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+}
+.entrevistaIntro p {
+  font-size: 14px;
+  color: #5C564E;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Caixa "Como responder" abaixo de cada pergunta */
+.perguntaAjuda {
+  background: #F7F5F2;
+  border: 0.5px solid #E8E4DE;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+.perguntaAjudaLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #C9A84C;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 5px;
+}
+.perguntaAjudaTexto {
+  font-size: 13px;
+  color: #6B655C;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .perguntaAjudaTexto { font-size: 12.5px; }
+  .entrevistaIntro p { font-size: 13px; }
+}

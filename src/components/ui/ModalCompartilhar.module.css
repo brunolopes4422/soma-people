@@ -1,0 +1,47 @@
+.backdrop {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(30,43,74,0.45); backdrop-filter: blur(2px);
+}
+.modal {
+  position: fixed; z-index: 101;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: calc(100% - 32px); max-width: 460px; max-height: 85vh; overflow-y: auto;
+  background: var(--surface, #fff); border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25); padding: 24px;
+}
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.titulo { font-size: 17px; font-weight: 600; color: var(--text, #1E2B4A); }
+.fechar {
+  width: 30px; height: 30px; border: none; background: var(--bg, #F5F4F2);
+  border-radius: 8px; cursor: pointer; font-size: 14px; color: var(--text-2, #6B655C);
+}
+.fechar:hover { background: #EAE6E0; }
+
+.linkBox {
+  padding: 12px 14px; background: var(--bg, #F7F5F2); border-radius: 10px;
+  border: 0.5px dashed var(--border-md, #D9D4CC); margin-bottom: 16px;
+}
+.linkTexto { font-size: 13px; color: var(--accent-2, #B8973D); word-break: break-all; font-weight: 500; }
+
+.previewLabel { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3, #8C8680); margin-bottom: 6px; }
+.preview {
+  font-size: 13px; color: var(--text-2, #4A453E); line-height: 1.6;
+  padding: 14px; background: var(--bg, #F7F5F2); border-radius: 10px;
+  white-space: pre-wrap; max-height: 200px; overflow-y: auto; margin-bottom: 18px;
+}
+
+.acoes { display: flex; gap: 8px; flex-wrap: wrap; }
+.btnAcao {
+  flex: 1; min-width: 130px; padding: 11px 14px;
+  border: 0.5px solid var(--border-md, #D9D4CC); border-radius: 10px;
+  background: var(--surface, #fff); color: var(--text, #2A2A2A);
+  font-size: 13px; font-weight: 500; font-family: var(--font, inherit); cursor: pointer; transition: all 0.12s;
+}
+.btnAcao:hover { background: var(--bg, #F7F5F2); border-color: var(--accent-2, #B8973D); }
+.btnWhatsapp {
+  flex: 1; min-width: 130px; padding: 11px 14px;
+  border: none; border-radius: 10px;
+  background: #25D366; color: #fff;
+  font-size: 13px; font-weight: 600; font-family: var(--font, inherit); cursor: pointer; transition: opacity 0.12s;
+}
+.btnWhatsapp:hover { opacity: 0.9; }

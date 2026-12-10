@@ -1,0 +1,38 @@
+# Dependências
+node_modules
+
+# Variáveis de ambiente (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+
+# Build
+dist
+dist-ssr
+
+# Vercel
+.vercel
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / SO
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Cache do Vite
+.vite
+
+node_modules
+dist
+.env
+.env.*
+!.env.example

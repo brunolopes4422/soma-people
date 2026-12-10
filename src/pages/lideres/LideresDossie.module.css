@@ -1,0 +1,67 @@
+.pagina { background: #EEF0F4; min-height: 100vh; padding: 16px; font-family: var(--font, 'Inter', sans-serif); }
+.msg { max-width: 520px; margin: 80px auto; text-align: center; color: #4A4640; font-family: var(--font, 'Inter', sans-serif); }
+.toolbar { max-width: 794px; margin: 0 auto 12px; display: flex; gap: 8px; align-items: center; }
+.espaco { flex: 1; }
+.btn { background: #fff; border: 0.5px solid rgba(0,0,0,0.15); border-radius: 8px; padding: 8px 14px; font-size: 13px; cursor: pointer; font-family: inherit; color: #1A1814; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btnPrim { background: #1B2A4A; color: #fff; border-color: #1B2A4A; }
+
+.doc { background: #fff; max-width: 794px; margin: 0 auto; padding: 36px 44px; color: #1A1814; font-size: 12.5px; line-height: 1.5; box-shadow: 0 2px 14px rgba(0,0,0,.08); }
+
+.capa { display: flex; align-items: center; gap: 18px; padding-bottom: 14px; border-bottom: 2px solid #C9A84C; margin-bottom: 14px; }
+.logo { height: 42px; width: auto; }
+.capaInfo { flex: 1; }
+.kicker { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #C9A84C; font-weight: 700; }
+.nome { font-size: 24px; font-weight: 700; color: #1B2A4A; letter-spacing: -.02em; margin: 2px 0; }
+.sub { font-size: 12px; color: #6B655D; }
+.foto { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid #C9A84C; }
+
+.aviso { background: #FBF6E6; border: 0.5px solid #E5D49A; border-radius: 8px; padding: 8px 12px; font-size: 11px; color: #6B5A1E; margin-bottom: 14px; }
+
+.secao { margin-top: 16px; }
+.quebra { break-before: auto; }
+.h2 { font-size: 11px; font-weight: 700; color: #C9A84C; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1.5px solid #C9A84C; padding-bottom: 3px; margin-bottom: 10px; display: block; }
+.h3 { font-size: 12.5px; font-weight: 700; color: #1B2A4A; margin-bottom: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.card { border: 0.5px solid rgba(0,0,0,.12); border-radius: 8px; padding: 10px 12px; break-inside: avoid; }
+.txt { margin: 4px 0; }
+.txtMuted { margin: 4px 0; font-size: 11px; color: #8C8680; }
+.vazio { color: #8C8680; font-style: italic; }
+.lista { padding-left: 18px; margin: 4px 0; }
+.lista li { margin-bottom: 3px; }
+.dl { display: grid; grid-template-columns: 92px 1fr; gap: 4px 8px; }
+.dl dt { font-weight: 700; color: #1B2A4A; font-size: 11.5px; }
+.dl dd { margin: 0; }
+
+.barra { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+.barraL { width: 14px; font-weight: 700; color: #1B2A4A; }
+.barraT { flex: 1; height: 8px; background: #EEF0F4; border-radius: 4px; overflow: hidden; }
+.barraF { height: 100%; background: #1B2A4A; }
+.barraV { width: 34px; text-align: right; font-size: 11px; color: #6B655D; }
+
+.tab { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+.tab th { text-align: left; background: #F4F2EC; color: #4A4640; padding: 5px 7px; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; }
+.tab td { padding: 5px 7px; border-bottom: 0.5px solid rgba(0,0,0,.08); vertical-align: top; }
+.tab tr { break-inside: avoid; }
+.rowLacuna td { background: #FDF1F0; }
+.rowEnsina td { background: #EEF7F0; }
+.tag { margin-left: 6px; font-size: 9px; padding: 1px 6px; border-radius: 100px; background: #F0EEE9; color: #4A4640; }
+.nota { padding: 1px 8px; border-radius: 100px; font-weight: 700; font-size: 11px; }
+.n_otimo { background: #E3F3E8; color: #1F6B3A; }
+.n_medio { background: #FCF1D8; color: #8A6410; }
+.n_fraco { background: #FADDDA; color: #A02A20; }
+.n_sem { background: #EEE; color: #777; }
+
+.rodape { margin-top: 20px; padding-top: 8px; border-top: 0.5px solid rgba(0,0,0,.12); font-size: 10px; color: #8C8680; text-align: center; }
+
+@media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } .doc { padding: 20px 16px; } }
+
+@page { size: A4; margin: 12mm; }
+@media print {
+  .noPrint { display: none !important; }
+  .pagina { background: #fff; padding: 0; min-height: 0; }
+  .doc { box-shadow: none; max-width: none; padding: 0; }
+  .grid2 { grid-template-columns: 1fr 1fr; }
+  .h2 { break-after: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

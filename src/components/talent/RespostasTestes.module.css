@@ -1,0 +1,35 @@
+.wrap { margin-top: 8px; }
+.botao {
+  width: 100%; text-align: left;
+  padding: 12px 16px;
+  background: var(--bg); border: 0.5px solid var(--border-md);
+  border-radius: 10px; cursor: pointer;
+  font-size: 13px; font-weight: 600; color: var(--text-2);
+  font-family: var(--font); transition: background 0.12s;
+}
+.botao:hover { background: var(--surface); }
+
+.conteudo { margin-top: 10px; display: flex; flex-direction: column; gap: 14px; }
+.estado { font-size: 13px; color: var(--text-3); font-style: italic; padding: 10px; }
+
+.teste { background: var(--bg); border-radius: 12px; padding: 16px; }
+.testeHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 12px;
+  padding-bottom: 10px; border-bottom: 0.5px solid var(--border);
+}
+.testeTitulo { font-size: 14px; font-weight: 700; color: var(--text); }
+.testeResultado {
+  font-size: 12px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+
+.lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; counter-reset: q; }
+.item { display: flex; flex-direction: column; gap: 3px; counter-increment: q; }
+.pergunta { font-size: 12px; color: var(--text-3); }
+.pergunta::before { content: counter(q) ". "; font-weight: 600; }
+.resposta {
+  font-size: 13px; color: var(--text); font-weight: 500;
+  padding: 6px 10px; background: var(--surface); border-radius: 8px;
+  border-left: 2px solid var(--accent-2, #B8973D);
+}

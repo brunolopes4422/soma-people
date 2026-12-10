@@ -1,0 +1,1228 @@
+.page { max-width: 1200px; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Header */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 600; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.deptSelect {
+  padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: 10px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer;
+  font-family: var(--font); outline: none;
+}
+
+/* ── Faixa DISC ──────────────────────────────────────── */
+.discCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.discCardHeader { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; }
+.discCardIcon { font-size: 22px; }
+.discCardTitulo { font-size: 16px; font-weight: 600; color: var(--soma-blue, #1E2B4A); }
+.discCardDesc { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-top: 4px; max-width: 620px; }
+
+.discVazio { font-size: 13px; color: var(--text-3); text-align: center; padding: 20px; }
+
+.discFaixa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.discFaixaCol { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.discFaixaLetra { font-size: 30px; font-weight: 700; }
+.discFaixaBarra { width: 100%; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.discFaixaFill { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.discFaixaPct { font-size: 20px; font-weight: 700; color: var(--text); }
+.discFaixaNome { font-size: 12px; color: var(--text-3); }
+
+/* ── Métricas ────────────────────────────────────────── */
+.secaoLabel { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.metricasGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.metricaCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.metricaIcone {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 4px;
+}
+.metricaLabel { font-size: 12px; color: var(--text-2); font-weight: 500; }
+.metricaNum { font-size: 30px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1.1; }
+.metricaSub { font-size: 11px; color: var(--text-3); }
+
+/* Aniversários do mês */
+.metricaCardAniv { grid-row: span 1; }
+.anivHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.anivContador { display: block; font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.anivLista { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; max-height: 160px; overflow-y: auto; }
+.anivItem {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 5px 8px; border-radius: 8px; transition: background 0.12s;
+}
+.anivItem:hover { background: var(--bg); }
+.anivHoje { background: rgba(201,168,76,0.1); }
+.anivDiaBadge {
+  width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg); color: var(--soma-blue, #1E2B4A);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.anivHoje .anivDiaBadge { background: var(--accent, #C9A84C); color: #fff; }
+.anivItemNome { font-size: 12px; color: var(--text); }
+
+/* ── Como interpretar ────────────────────────────────── */
+.interpretarCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.interpretarHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.interpretarIcon { font-size: 18px; }
+.interpretarTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.interpretarGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.interpretarItem { display: flex; flex-direction: column; gap: 8px; }
+.interpretarLetraRow { display: flex; align-items: center; gap: 8px; }
+.interpretarLetra { font-size: 22px; font-weight: 700; }
+.interpretarNome { font-size: 13px; font-weight: 600; color: var(--text); }
+.interpretarTraits { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+.interpretarTags { display: flex; flex-wrap: wrap; gap: 5px; }
+.interpretarTag { font-size: 10px; padding: 3px 9px; border-radius: 100px; font-weight: 500; }
+
+/* ── Distribuição ────────────────────────────────────── */
+.distribCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+.distribTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+.distribGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.distribItem { display: flex; align-items: center; gap: 10px; }
+.distribLetra {
+  width: 40px; height: 40px; border-radius: 10px; color: #fff;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.distribInfo { display: flex; flex-direction: column; }
+.distribNome { font-size: 13px; font-weight: 500; color: var(--text); }
+.distribQtd { font-size: 11px; color: var(--text-3); }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .metricasGrid { grid-template-columns: repeat(2, 1fr); }
+  .interpretarGrid { grid-template-columns: repeat(2, 1fr); }
+  .distribGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .discFaixa { gap: 12px; }
+  .discFaixaLetra { font-size: 22px; }
+  .discFaixaPct { font-size: 16px; }
+  .discFaixaNome { font-size: 10px; }
+  .metricasGrid { grid-template-columns: 1fr 1fr; }
+  .interpretarGrid { grid-template-columns: 1fr; }
+}
+
+/* Cards clicáveis (linkam pro relatório) */
+.metricaClicavel { cursor: pointer; transition: border-color 0.12s, transform 0.12s; }
+.metricaClicavel:hover { border-color: var(--accent, #C9A84C); transform: translateY(-2px); }
+
+/* ── Rotatividade (turnover) com filtro ──────────────── */
+.rotatividadeCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+.rotHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.rotTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.rotFiltro { display: flex; gap: 8px; }
+.rotSelect {
+  padding: 7px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer; font-family: var(--font);
+}
+
+.rotGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rotBloco { background: var(--bg); border-radius: 12px; padding: 16px; }
+.rotBlocoTopo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.rotBlocoLabel { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.rotNum { font-size: 26px; font-weight: 700; line-height: 1; }
+.rotEntrada { color: #1A7A4A; }
+.rotSaida { color: #C03030; }
+.rotVazio { font-size: 12px; color: var(--text-3); font-style: italic; }
+.rotLista { display: flex; flex-direction: column; gap: 6px; }
+.rotNome {
+  font-size: 13px; color: var(--text); cursor: pointer; padding: 6px 10px;
+  background: var(--surface); border-radius: 8px; transition: background 0.12s;
+}
+.rotNome:hover { background: var(--accent-bg, #FBF7EC); color: var(--accent-2, #B8973D); }
+
+.rotAno {
+  margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.rotAnoLabel { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.rotAnoItem { font-size: 13px; color: var(--text-3); }
+.rotAnoItem strong { font-weight: 700; color: var(--text); }
+
+@media (max-width: 600px) {
+  .rotGrid { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   COLE ISTO NO FINAL de src/pages/FichaColaborador.module.css
+   Corrige o alinhamento dos botões do cabeçalho + menu de links
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Container dos botões de ação — mantém tudo alinhado à direita,
+   quebra linha com elegância em telas menores */
+.cabecalhoAcoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+/* Botões de ação padronizados */
+.cabecalhoAcoes .btnPDF,
+.cabecalhoAcoes .btnEditar {
+  padding: 7px 14px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+  line-height: 1;
+}
+.cabecalhoAcoes .btnPDF:hover,
+.cabecalhoAcoes .btnEditar:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-2, #B8973D);
+}
+
+/* Menu "+ Links" */
+.menuWrap { position: relative; }
+.btnMais {
+  padding: 7px 14px;
+  border: 0.5px solid var(--accent-2, #B8973D);
+  border-radius: var(--radius-sm);
+  background: var(--accent-bg, #FBF7EC);
+  color: var(--accent-2, #B8973D);
+  font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap; line-height: 1;
+}
+.btnMais:hover { background: var(--accent-2, #B8973D); color: #fff; }
+
+/* Backdrop invisível para fechar ao clicar fora */
+.menuBackdrop {
+  position: fixed; inset: 0; z-index: 40;
+}
+
+/* Dropdown de ações */
+.menuDropdown {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 50;
+  background: var(--surface);
+  border: 0.5px solid var(--border-md);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 6px;
+  min-width: 210px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; text-align: left;
+  padding: 10px 12px;
+  border: none; background: none;
+  border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  cursor: pointer; transition: background 0.12s;
+}
+.menuItem:hover:not(:disabled) { background: var(--bg); }
+.menuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menuDivisor { height: 0.5px; background: var(--border); margin: 4px 0; }
+.menuLabel {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3);
+  padding: 4px 12px 2px;
+}
+
+/* Em telas estreitas, os botões vão para baixo do nome, alinhados à esquerda */
+@media (max-width: 640px) {
+  .cabecalho { flex-wrap: wrap; }
+  .cabecalhoAcoes { justify-content: flex-start; width: 100%; margin-top: 10px; }
+  .menuDropdown { right: auto; left: 0; }
+}
+
+/* Selo "veio do banco de talentos" */
+.tagBanco {
+  font-size: 11px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  background: #FBF7EC; color: #B8973D;
+  border: 0.5px solid #EFE7D0;
+}
+
+/* ── Seção "Como me tratar" ─────────────────────────── */
+.comoTratarHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.btnEditarPref {
+  padding: 5px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  background: var(--surface); color: var(--text-2); font-size: 12px;
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnEditarPref:hover { background: var(--bg); border-color: var(--accent-2, #B8973D); color: var(--accent-2, #B8973D); }
+
+.comoTratarVazio { font-size: 13px; color: var(--text-3); font-style: italic; line-height: 1.5; }
+
+.comoTratarGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.comoTratarCol { }
+.comoTratarSub { font-size: 12px; font-weight: 600; color: var(--text-3); margin-bottom: 8px; }
+.comoTratarLista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.itemGosta, .itemNaoGosta {
+  font-size: 13px; padding: 8px 12px; border-radius: 8px; line-height: 1.4;
+}
+.itemGosta { background: #E8F5EE; color: #1A7A4A; }
+.itemNaoGosta { background: #FBECEC; color: #C03030; }
+
+.comoTratarObs { margin-top: 14px; }
+.comoTratarObsTexto {
+  font-size: 13px; color: var(--text-2); line-height: 1.6;
+  padding: 12px; background: var(--bg); border-radius: 10px;
+}
+.comoTratarOrigem { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 10px; }
+
+.comoTratarEdicao { display: flex; flex-direction: column; }
+.inputPref {
+  width: 100%; padding: 9px 12px; margin-bottom: 8px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); box-sizing: border-box;
+}
+.inputPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.textareaPref {
+  width: 100%; padding: 9px 12px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); resize: vertical; box-sizing: border-box;
+}
+.textareaPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.comoTratarBotoes { display: flex; gap: 8px; margin-top: 14px; }
+.btnSalvarPref {
+  padding: 9px 20px; background: var(--soma-blue, #1E2B4A); color: #fff;
+  border: none; border-radius: 8px; font-size: 13px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+}
+.btnSalvarPref:disabled { opacity: 0.6; }
+.btnCancelarPref {
+  padding: 9px 20px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+
+@media (max-width: 560px) { .comoTratarGrid { grid-template-columns: 1fr; } }
+
+/* ── Legibilidade dos textos longos (anotações, avaliações, comentários) ── */
+.avaliacaoTexto, .anotacaoTexto {
+  white-space: pre-wrap;    /* preserva parágrafos e quebras de linha */
+  word-break: break-word;
+  line-height: 1.7;
+}
+
+.page { max-width: 1200px; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Header */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 600; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.deptSelect {
+  padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: 10px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer;
+  font-family: var(--font); outline: none;
+}
+
+/* ── Faixa DISC ──────────────────────────────────────── */
+.discCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.discCardHeader { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; }
+.discCardIcon { font-size: 22px; }
+.discCardTitulo { font-size: 16px; font-weight: 600; color: var(--soma-blue, #1E2B4A); }
+.discCardDesc { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-top: 4px; max-width: 620px; }
+
+.discVazio { font-size: 13px; color: var(--text-3); text-align: center; padding: 20px; }
+
+.discFaixa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.discFaixaCol { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.discFaixaLetra { font-size: 30px; font-weight: 700; }
+.discFaixaBarra { width: 100%; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.discFaixaFill { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.discFaixaPct { font-size: 20px; font-weight: 700; color: var(--text); }
+.discFaixaNome { font-size: 12px; color: var(--text-3); }
+
+/* ── Métricas ────────────────────────────────────────── */
+.secaoLabel { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.metricasGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.metricaCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.metricaIcone {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 4px;
+}
+.metricaLabel { font-size: 12px; color: var(--text-2); font-weight: 500; }
+.metricaNum { font-size: 30px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1.1; }
+.metricaSub { font-size: 11px; color: var(--text-3); }
+
+/* Aniversários do mês */
+.metricaCardAniv { grid-row: span 1; }
+.anivHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.anivContador { display: block; font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.anivLista { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; max-height: 160px; overflow-y: auto; }
+.anivItem {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 5px 8px; border-radius: 8px; transition: background 0.12s;
+}
+.anivItem:hover { background: var(--bg); }
+.anivHoje { background: rgba(201,168,76,0.1); }
+.anivDiaBadge {
+  width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg); color: var(--soma-blue, #1E2B4A);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.anivHoje .anivDiaBadge { background: var(--accent, #C9A84C); color: #fff; }
+.anivItemNome { font-size: 12px; color: var(--text); }
+
+/* ── Como interpretar ────────────────────────────────── */
+.interpretarCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.interpretarHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.interpretarIcon { font-size: 18px; }
+.interpretarTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.interpretarGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.interpretarItem { display: flex; flex-direction: column; gap: 8px; }
+.interpretarLetraRow { display: flex; align-items: center; gap: 8px; }
+.interpretarLetra { font-size: 22px; font-weight: 700; }
+.interpretarNome { font-size: 13px; font-weight: 600; color: var(--text); }
+.interpretarTraits { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+.interpretarTags { display: flex; flex-wrap: wrap; gap: 5px; }
+.interpretarTag { font-size: 10px; padding: 3px 9px; border-radius: 100px; font-weight: 500; }
+
+/* ── Distribuição ────────────────────────────────────── */
+.distribCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+.distribTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+.distribGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.distribItem { display: flex; align-items: center; gap: 10px; }
+.distribLetra {
+  width: 40px; height: 40px; border-radius: 10px; color: #fff;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.distribInfo { display: flex; flex-direction: column; }
+.distribNome { font-size: 13px; font-weight: 500; color: var(--text); }
+.distribQtd { font-size: 11px; color: var(--text-3); }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .metricasGrid { grid-template-columns: repeat(2, 1fr); }
+  .interpretarGrid { grid-template-columns: repeat(2, 1fr); }
+  .distribGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .discFaixa { gap: 12px; }
+  .discFaixaLetra { font-size: 22px; }
+  .discFaixaPct { font-size: 16px; }
+  .discFaixaNome { font-size: 10px; }
+  .metricasGrid { grid-template-columns: 1fr 1fr; }
+  .interpretarGrid { grid-template-columns: 1fr; }
+}
+
+/* Cards clicáveis (linkam pro relatório) */
+.metricaClicavel { cursor: pointer; transition: border-color 0.12s, transform 0.12s; }
+.metricaClicavel:hover { border-color: var(--accent, #C9A84C); transform: translateY(-2px); }
+
+/* ── Rotatividade (turnover) com filtro ──────────────── */
+.rotatividadeCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+.rotHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.rotTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.rotFiltro { display: flex; gap: 8px; }
+.rotSelect {
+  padding: 7px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer; font-family: var(--font);
+}
+
+.rotGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rotBloco { background: var(--bg); border-radius: 12px; padding: 16px; }
+.rotBlocoTopo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.rotBlocoLabel { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.rotNum { font-size: 26px; font-weight: 700; line-height: 1; }
+.rotEntrada { color: #1A7A4A; }
+.rotSaida { color: #C03030; }
+.rotVazio { font-size: 12px; color: var(--text-3); font-style: italic; }
+.rotLista { display: flex; flex-direction: column; gap: 6px; }
+.rotNome {
+  font-size: 13px; color: var(--text); cursor: pointer; padding: 6px 10px;
+  background: var(--surface); border-radius: 8px; transition: background 0.12s;
+}
+.rotNome:hover { background: var(--accent-bg, #FBF7EC); color: var(--accent-2, #B8973D); }
+
+.rotAno {
+  margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.rotAnoLabel { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.rotAnoItem { font-size: 13px; color: var(--text-3); }
+.rotAnoItem strong { font-weight: 700; color: var(--text); }
+
+@media (max-width: 600px) {
+  .rotGrid { grid-template-columns: 1fr; }
+}
+
+/* ── Gráfico de pizza da rotatividade ────────────────── */
+.rotGrafico {
+  margin-top: 18px; padding-top: 16px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap; justify-content: center;
+}
+.rotLegenda { display: flex; flex-direction: column; gap: 10px; }
+.rotLegendaItem { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.rotLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+
+@media (max-width: 560px) {
+  .rotGrafico { flex-direction: column; gap: 14px; }
+}
+
+/* ── Gráfico de linha da rotatividade (ajuste) ────────── */
+.rotLegendaLinha { width: 18px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+
+/* ── Card de faixa etária ─────────────────────────────── */
+.idadeCard {
+  background: var(--surface); border-radius: 16px; padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 20px;
+}
+.idadeHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+}
+.secaoTituloDash { font-size: 16px; font-weight: 600; color: var(--text); }
+.idadeMedia {
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+.idadeGrid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+}
+.idadeItem {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 16px 8px; background: var(--bg); border-radius: 12px;
+}
+.idadeQtd { font-size: 26px; font-weight: 700; color: var(--soma-blue, #1E2B4A); }
+.idadeFaixa { font-size: 11px; color: var(--text-3); text-align: center; }
+.idadeNota { font-size: 12px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+@media (max-width: 700px) {
+  .idadeGrid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 400px) {
+  .idadeGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.page { max-width: 1200px; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Header */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 600; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.deptSelect {
+  padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: 10px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer;
+  font-family: var(--font); outline: none;
+}
+
+/* ── Faixa DISC ──────────────────────────────────────── */
+.discCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.discCardHeader { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; }
+.discCardIcon { font-size: 22px; }
+.discCardTitulo { font-size: 16px; font-weight: 600; color: var(--soma-blue, #1E2B4A); }
+.discCardDesc { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-top: 4px; max-width: 620px; }
+
+.discVazio { font-size: 13px; color: var(--text-3); text-align: center; padding: 20px; }
+
+.discFaixa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.discFaixaCol { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.discFaixaLetra { font-size: 30px; font-weight: 700; }
+.discFaixaBarra { width: 100%; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.discFaixaFill { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.discFaixaPct { font-size: 20px; font-weight: 700; color: var(--text); }
+.discFaixaNome { font-size: 12px; color: var(--text-3); }
+
+/* ── Métricas ────────────────────────────────────────── */
+.secaoLabel { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.metricasGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.metricaCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.metricaIcone {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 4px;
+}
+.metricaLabel { font-size: 12px; color: var(--text-2); font-weight: 500; }
+.metricaNum { font-size: 30px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1.1; }
+.metricaSub { font-size: 11px; color: var(--text-3); }
+
+/* Aniversários do mês */
+.metricaCardAniv { grid-row: span 1; }
+.anivHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.anivContador { display: block; font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.anivLista { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; max-height: 160px; overflow-y: auto; }
+.anivItem {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 5px 8px; border-radius: 8px; transition: background 0.12s;
+}
+.anivItem:hover { background: var(--bg); }
+.anivHoje { background: rgba(201,168,76,0.1); }
+.anivDiaBadge {
+  width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg); color: var(--soma-blue, #1E2B4A);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.anivHoje .anivDiaBadge { background: var(--accent, #C9A84C); color: #fff; }
+.anivItemNome { font-size: 12px; color: var(--text); }
+
+/* ── Como interpretar ────────────────────────────────── */
+.interpretarCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.interpretarHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.interpretarIcon { font-size: 18px; }
+.interpretarTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.interpretarGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.interpretarItem { display: flex; flex-direction: column; gap: 8px; }
+.interpretarLetraRow { display: flex; align-items: center; gap: 8px; }
+.interpretarLetra { font-size: 22px; font-weight: 700; }
+.interpretarNome { font-size: 13px; font-weight: 600; color: var(--text); }
+.interpretarTraits { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+.interpretarTags { display: flex; flex-wrap: wrap; gap: 5px; }
+.interpretarTag { font-size: 10px; padding: 3px 9px; border-radius: 100px; font-weight: 500; }
+
+/* ── Distribuição ────────────────────────────────────── */
+.distribCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+.distribTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+.distribGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.distribItem { display: flex; align-items: center; gap: 10px; }
+.distribLetra {
+  width: 40px; height: 40px; border-radius: 10px; color: #fff;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.distribInfo { display: flex; flex-direction: column; }
+.distribNome { font-size: 13px; font-weight: 500; color: var(--text); }
+.distribQtd { font-size: 11px; color: var(--text-3); }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .metricasGrid { grid-template-columns: repeat(2, 1fr); }
+  .interpretarGrid { grid-template-columns: repeat(2, 1fr); }
+  .distribGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .discFaixa { gap: 12px; }
+  .discFaixaLetra { font-size: 22px; }
+  .discFaixaPct { font-size: 16px; }
+  .discFaixaNome { font-size: 10px; }
+  .metricasGrid { grid-template-columns: 1fr 1fr; }
+  .interpretarGrid { grid-template-columns: 1fr; }
+}
+
+/* Cards clicáveis (linkam pro relatório) */
+.metricaClicavel { cursor: pointer; transition: border-color 0.12s, transform 0.12s; }
+.metricaClicavel:hover { border-color: var(--accent, #C9A84C); transform: translateY(-2px); }
+
+/* ── Rotatividade (turnover) com filtro ──────────────── */
+.rotatividadeCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+.rotHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.rotTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.rotFiltro { display: flex; gap: 8px; }
+.rotSelect {
+  padding: 7px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer; font-family: var(--font);
+}
+
+.rotGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rotBloco { background: var(--bg); border-radius: 12px; padding: 16px; }
+.rotBlocoTopo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.rotBlocoLabel { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.rotNum { font-size: 26px; font-weight: 700; line-height: 1; }
+.rotEntrada { color: #1A7A4A; }
+.rotSaida { color: #C03030; }
+.rotVazio { font-size: 12px; color: var(--text-3); font-style: italic; }
+.rotLista { display: flex; flex-direction: column; gap: 6px; }
+.rotNome {
+  font-size: 13px; color: var(--text); cursor: pointer; padding: 6px 10px;
+  background: var(--surface); border-radius: 8px; transition: background 0.12s;
+}
+.rotNome:hover { background: var(--accent-bg, #FBF7EC); color: var(--accent-2, #B8973D); }
+
+.rotAno {
+  margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.rotAnoLabel { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.rotAnoItem { font-size: 13px; color: var(--text-3); }
+.rotAnoItem strong { font-weight: 700; color: var(--text); }
+
+@media (max-width: 600px) {
+  .rotGrid { grid-template-columns: 1fr; }
+}
+
+/* ── Gráfico de pizza da rotatividade ────────────────── */
+.rotGrafico {
+  margin-top: 18px; padding-top: 16px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap; justify-content: center;
+}
+.rotLegenda { display: flex; flex-direction: column; gap: 10px; }
+.rotLegendaItem { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.rotLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+
+@media (max-width: 560px) {
+  .rotGrafico { flex-direction: column; gap: 14px; }
+}
+
+/* ── Gráfico de linha da rotatividade (ajuste) ────────── */
+.rotLegendaLinha { width: 18px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+
+/* ── Card de faixa etária ─────────────────────────────── */
+.idadeCard {
+  background: var(--surface); border-radius: 16px; padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 20px;
+}
+.idadeHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+}
+.secaoTituloDash { font-size: 16px; font-weight: 600; color: var(--text); }
+.idadeMedia {
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+.idadeGrid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+}
+.idadeItem {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 16px 8px; background: var(--bg); border-radius: 12px;
+}
+.idadeQtd { font-size: 26px; font-weight: 700; color: var(--soma-blue, #1E2B4A); }
+.idadeFaixa { font-size: 11px; color: var(--text-3); text-align: center; }
+.idadeNota { font-size: 12px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+@media (max-width: 700px) {
+  .idadeGrid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 400px) {
+  .idadeGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Mini-barras nos cards de idade ───────────────────── */
+.idadeItem { position: relative; justify-content: flex-start; min-height: 96px; padding-bottom: 12px; }
+.idadeBarraWrap {
+  width: 100%; height: 40px; display: flex; align-items: flex-end;
+  justify-content: center; margin-top: 8px;
+}
+.idadeBarra {
+  width: 60%; min-height: 3px; border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, #C9A84C, #E3CE8A);
+  transition: height 0.4s ease;
+}
+
+.page { max-width: 1200px; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Header */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 600; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.deptSelect {
+  padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: 10px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer;
+  font-family: var(--font); outline: none;
+}
+
+/* ── Faixa DISC ──────────────────────────────────────── */
+.discCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.discCardHeader { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; }
+.discCardIcon { font-size: 22px; }
+.discCardTitulo { font-size: 16px; font-weight: 600; color: var(--soma-blue, #1E2B4A); }
+.discCardDesc { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-top: 4px; max-width: 620px; }
+
+.discVazio { font-size: 13px; color: var(--text-3); text-align: center; padding: 20px; }
+
+.discFaixa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.discFaixaCol { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.discFaixaLetra { font-size: 30px; font-weight: 700; }
+.discFaixaBarra { width: 100%; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.discFaixaFill { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.discFaixaPct { font-size: 20px; font-weight: 700; color: var(--text); }
+.discFaixaNome { font-size: 12px; color: var(--text-3); }
+
+/* ── Métricas ────────────────────────────────────────── */
+.secaoLabel { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.metricasGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.metricaCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.metricaIcone {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 4px;
+}
+.metricaLabel { font-size: 12px; color: var(--text-2); font-weight: 500; }
+.metricaNum { font-size: 30px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1.1; }
+.metricaSub { font-size: 11px; color: var(--text-3); }
+
+/* Aniversários do mês */
+.metricaCardAniv { grid-row: span 1; }
+.anivHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.anivContador { display: block; font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.anivLista { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; max-height: 160px; overflow-y: auto; }
+.anivItem {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 5px 8px; border-radius: 8px; transition: background 0.12s;
+}
+.anivItem:hover { background: var(--bg); }
+.anivHoje { background: rgba(201,168,76,0.1); }
+.anivDiaBadge {
+  width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg); color: var(--soma-blue, #1E2B4A);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.anivHoje .anivDiaBadge { background: var(--accent, #C9A84C); color: #fff; }
+.anivItemNome { font-size: 12px; color: var(--text); }
+
+/* ── Como interpretar ────────────────────────────────── */
+.interpretarCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.interpretarHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.interpretarIcon { font-size: 18px; }
+.interpretarTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.interpretarGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.interpretarItem { display: flex; flex-direction: column; gap: 8px; }
+.interpretarLetraRow { display: flex; align-items: center; gap: 8px; }
+.interpretarLetra { font-size: 22px; font-weight: 700; }
+.interpretarNome { font-size: 13px; font-weight: 600; color: var(--text); }
+.interpretarTraits { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+.interpretarTags { display: flex; flex-wrap: wrap; gap: 5px; }
+.interpretarTag { font-size: 10px; padding: 3px 9px; border-radius: 100px; font-weight: 500; }
+
+/* ── Distribuição ────────────────────────────────────── */
+.distribCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+.distribTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+.distribGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.distribItem { display: flex; align-items: center; gap: 10px; }
+.distribLetra {
+  width: 40px; height: 40px; border-radius: 10px; color: #fff;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.distribInfo { display: flex; flex-direction: column; }
+.distribNome { font-size: 13px; font-weight: 500; color: var(--text); }
+.distribQtd { font-size: 11px; color: var(--text-3); }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .metricasGrid { grid-template-columns: repeat(2, 1fr); }
+  .interpretarGrid { grid-template-columns: repeat(2, 1fr); }
+  .distribGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .discFaixa { gap: 12px; }
+  .discFaixaLetra { font-size: 22px; }
+  .discFaixaPct { font-size: 16px; }
+  .discFaixaNome { font-size: 10px; }
+  .metricasGrid { grid-template-columns: 1fr 1fr; }
+  .interpretarGrid { grid-template-columns: 1fr; }
+}
+
+/* Cards clicáveis (linkam pro relatório) */
+.metricaClicavel { cursor: pointer; transition: border-color 0.12s, transform 0.12s; }
+.metricaClicavel:hover { border-color: var(--accent, #C9A84C); transform: translateY(-2px); }
+
+/* ── Rotatividade (turnover) com filtro ──────────────── */
+.rotatividadeCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+.rotHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.rotTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.rotFiltro { display: flex; gap: 8px; }
+.rotSelect {
+  padding: 7px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer; font-family: var(--font);
+}
+
+.rotGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rotBloco { background: var(--bg); border-radius: 12px; padding: 16px; }
+.rotBlocoTopo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.rotBlocoLabel { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.rotNum { font-size: 26px; font-weight: 700; line-height: 1; }
+.rotEntrada { color: #1A7A4A; }
+.rotSaida { color: #C03030; }
+.rotVazio { font-size: 12px; color: var(--text-3); font-style: italic; }
+.rotLista { display: flex; flex-direction: column; gap: 6px; }
+.rotNome {
+  font-size: 13px; color: var(--text); cursor: pointer; padding: 6px 10px;
+  background: var(--surface); border-radius: 8px; transition: background 0.12s;
+}
+.rotNome:hover { background: var(--accent-bg, #FBF7EC); color: var(--accent-2, #B8973D); }
+
+.rotAno {
+  margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.rotAnoLabel { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.rotAnoItem { font-size: 13px; color: var(--text-3); }
+.rotAnoItem strong { font-weight: 700; color: var(--text); }
+
+@media (max-width: 600px) {
+  .rotGrid { grid-template-columns: 1fr; }
+}
+
+/* ── Gráfico de pizza da rotatividade ────────────────── */
+.rotGrafico {
+  margin-top: 18px; padding-top: 16px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap; justify-content: center;
+}
+.rotLegenda { display: flex; flex-direction: column; gap: 10px; }
+.rotLegendaItem { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.rotLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+
+@media (max-width: 560px) {
+  .rotGrafico { flex-direction: column; gap: 14px; }
+}
+
+/* ── Gráfico de linha da rotatividade (ajuste) ────────── */
+.rotLegendaLinha { width: 18px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+
+/* ── Card de faixa etária ─────────────────────────────── */
+.idadeCard {
+  background: var(--surface); border-radius: 16px; padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 20px;
+}
+.idadeHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+}
+.secaoTituloDash { font-size: 16px; font-weight: 600; color: var(--text); }
+.idadeMedia {
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+.idadeGrid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+}
+.idadeItem {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 16px 8px; background: var(--bg); border-radius: 12px;
+}
+.idadeQtd { font-size: 26px; font-weight: 700; color: var(--soma-blue, #1E2B4A); }
+.idadeFaixa { font-size: 11px; color: var(--text-3); text-align: center; }
+.idadeNota { font-size: 12px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+@media (max-width: 700px) {
+  .idadeGrid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 400px) {
+  .idadeGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Mini-barras nos cards de idade ───────────────────── */
+.idadeItem { position: relative; justify-content: flex-start; min-height: 96px; padding-bottom: 12px; }
+.idadeBarraWrap {
+  width: 100%; height: 40px; display: flex; align-items: flex-end;
+  justify-content: center; margin-top: 8px;
+}
+.idadeBarra {
+  width: 60%; min-height: 3px; border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, #C9A84C, #E3CE8A);
+  transition: height 0.4s ease;
+}
+
+/* ── Donut de faixa etária ────────────────────────────── */
+.idadeDonutWrap {
+  display: flex; align-items: center; gap: 32px; flex-wrap: wrap; justify-content: center;
+}
+.idadeLegenda { display: flex; flex-direction: column; gap: 10px; min-width: 220px; }
+.idadeLegendaItem { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.idadeLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+.idadeLegendaLabel { color: var(--text-2); flex: 1; }
+.idadeLegendaValor { color: var(--text); font-weight: 600; }
+
+@media (max-width: 560px) {
+  .idadeDonutWrap { flex-direction: column; gap: 20px; }
+  .idadeLegenda { min-width: 100%; }
+}
+
+.page { max-width: 1200px; }
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Header */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 600; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.deptSelect {
+  padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: 10px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer;
+  font-family: var(--font); outline: none;
+}
+
+/* ── Faixa DISC ──────────────────────────────────────── */
+.discCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.discCardHeader { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; }
+.discCardIcon { font-size: 22px; }
+.discCardTitulo { font-size: 16px; font-weight: 600; color: var(--soma-blue, #1E2B4A); }
+.discCardDesc { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-top: 4px; max-width: 620px; }
+
+.discVazio { font-size: 13px; color: var(--text-3); text-align: center; padding: 20px; }
+
+.discFaixa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.discFaixaCol { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.discFaixaLetra { font-size: 30px; font-weight: 700; }
+.discFaixaBarra { width: 100%; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.discFaixaFill { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.discFaixaPct { font-size: 20px; font-weight: 700; color: var(--text); }
+.discFaixaNome { font-size: 12px; color: var(--text-3); }
+
+/* ── Métricas ────────────────────────────────────────── */
+.secaoLabel { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
+.metricasGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.metricaCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.metricaIcone {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 4px;
+}
+.metricaLabel { font-size: 12px; color: var(--text-2); font-weight: 500; }
+.metricaNum { font-size: 30px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1.1; }
+.metricaSub { font-size: 11px; color: var(--text-3); }
+
+/* Aniversários do mês */
+.metricaCardAniv { grid-row: span 1; }
+.anivHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.anivContador { display: block; font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.anivLista { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; max-height: 160px; overflow-y: auto; }
+.anivItem {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 5px 8px; border-radius: 8px; transition: background 0.12s;
+}
+.anivItem:hover { background: var(--bg); }
+.anivHoje { background: rgba(201,168,76,0.1); }
+.anivDiaBadge {
+  width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg); color: var(--soma-blue, #1E2B4A);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.anivHoje .anivDiaBadge { background: var(--accent, #C9A84C); color: #fff; }
+.anivItemNome { font-size: 12px; color: var(--text); }
+
+/* ── Como interpretar ────────────────────────────────── */
+.interpretarCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 24px;
+}
+.interpretarHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.interpretarIcon { font-size: 18px; }
+.interpretarTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.interpretarGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.interpretarItem { display: flex; flex-direction: column; gap: 8px; }
+.interpretarLetraRow { display: flex; align-items: center; gap: 8px; }
+.interpretarLetra { font-size: 22px; font-weight: 700; }
+.interpretarNome { font-size: 13px; font-weight: 600; color: var(--text); }
+.interpretarTraits { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+.interpretarTags { display: flex; flex-wrap: wrap; gap: 5px; }
+.interpretarTag { font-size: 10px; padding: 3px 9px; border-radius: 100px; font-weight: 500; }
+
+/* ── Distribuição ────────────────────────────────────── */
+.distribCard {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+.distribTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+.distribGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.distribItem { display: flex; align-items: center; gap: 10px; }
+.distribLetra {
+  width: 40px; height: 40px; border-radius: 10px; color: #fff;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.distribInfo { display: flex; flex-direction: column; }
+.distribNome { font-size: 13px; font-weight: 500; color: var(--text); }
+.distribQtd { font-size: 11px; color: var(--text-3); }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .metricasGrid { grid-template-columns: repeat(2, 1fr); }
+  .interpretarGrid { grid-template-columns: repeat(2, 1fr); }
+  .distribGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .discFaixa { gap: 12px; }
+  .discFaixaLetra { font-size: 22px; }
+  .discFaixaPct { font-size: 16px; }
+  .discFaixaNome { font-size: 10px; }
+  .metricasGrid { grid-template-columns: 1fr 1fr; }
+  .interpretarGrid { grid-template-columns: 1fr; }
+}
+
+/* Cards clicáveis (linkam pro relatório) */
+.metricaClicavel { cursor: pointer; transition: border-color 0.12s, transform 0.12s; }
+.metricaClicavel:hover { border-color: var(--accent, #C9A84C); transform: translateY(-2px); }
+
+/* ── Rotatividade (turnover) com filtro ──────────────── */
+.rotatividadeCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+.rotHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.rotTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.rotFiltro { display: flex; gap: 8px; }
+.rotSelect {
+  padding: 7px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text); background: var(--surface); cursor: pointer; font-family: var(--font);
+}
+
+.rotGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rotBloco { background: var(--bg); border-radius: 12px; padding: 16px; }
+.rotBlocoTopo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.rotBlocoLabel { font-size: 12px; font-weight: 600; color: var(--text-3); }
+.rotNum { font-size: 26px; font-weight: 700; line-height: 1; }
+.rotEntrada { color: #1A7A4A; }
+.rotSaida { color: #C03030; }
+.rotVazio { font-size: 12px; color: var(--text-3); font-style: italic; }
+.rotLista { display: flex; flex-direction: column; gap: 6px; }
+.rotNome {
+  font-size: 13px; color: var(--text); cursor: pointer; padding: 6px 10px;
+  background: var(--surface); border-radius: 8px; transition: background 0.12s;
+}
+.rotNome:hover { background: var(--accent-bg, #FBF7EC); color: var(--accent-2, #B8973D); }
+
+.rotAno {
+  margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.rotAnoLabel { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.rotAnoItem { font-size: 13px; color: var(--text-3); }
+.rotAnoItem strong { font-weight: 700; color: var(--text); }
+
+@media (max-width: 600px) {
+  .rotGrid { grid-template-columns: 1fr; }
+}
+
+/* ── Gráfico de pizza da rotatividade ────────────────── */
+.rotGrafico {
+  margin-top: 18px; padding-top: 16px; border-top: 0.5px solid var(--border);
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap; justify-content: center;
+}
+.rotLegenda { display: flex; flex-direction: column; gap: 10px; }
+.rotLegendaItem { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.rotLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+
+@media (max-width: 560px) {
+  .rotGrafico { flex-direction: column; gap: 14px; }
+}
+
+/* ── Gráfico de linha da rotatividade (ajuste) ────────── */
+.rotLegendaLinha { width: 18px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+
+/* ── Card de faixa etária ─────────────────────────────── */
+.idadeCard {
+  background: var(--surface); border-radius: 16px; padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 20px;
+}
+.idadeHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+}
+.secaoTituloDash { font-size: 16px; font-weight: 600; color: var(--text); }
+.idadeMedia {
+  font-size: 13px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 4px 12px; border-radius: 20px;
+}
+.idadeGrid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+}
+.idadeItem {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 16px 8px; background: var(--bg); border-radius: 12px;
+}
+.idadeQtd { font-size: 26px; font-weight: 700; color: var(--soma-blue, #1E2B4A); }
+.idadeFaixa { font-size: 11px; color: var(--text-3); text-align: center; }
+.idadeNota { font-size: 12px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+@media (max-width: 700px) {
+  .idadeGrid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 400px) {
+  .idadeGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Mini-barras nos cards de idade ───────────────────── */
+.idadeItem { position: relative; justify-content: flex-start; min-height: 96px; padding-bottom: 12px; }
+.idadeBarraWrap {
+  width: 100%; height: 40px; display: flex; align-items: flex-end;
+  justify-content: center; margin-top: 8px;
+}
+.idadeBarra {
+  width: 60%; min-height: 3px; border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, #C9A84C, #E3CE8A);
+  transition: height 0.4s ease;
+}
+
+/* ── Donut de faixa etária ────────────────────────────── */
+.idadeDonutWrap {
+  display: flex; align-items: center; gap: 32px; flex-wrap: wrap; justify-content: center;
+}
+.idadeLegenda { display: flex; flex-direction: column; gap: 10px; min-width: 220px; }
+.idadeLegendaItem { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.idadeLegendaCor { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+.idadeLegendaLabel { color: var(--text-2); flex: 1; }
+.idadeLegendaValor { color: var(--text); font-weight: 600; }
+
+@media (max-width: 560px) {
+  .idadeDonutWrap { flex-direction: column; gap: 20px; }
+  .idadeLegenda { min-width: 100%; }
+}
+
+/* ── Segundo donut (gerações) ─────────────────────────── */
+.idadeBadges { display: flex; gap: 8px; flex-wrap: wrap; }
+.geracaoDivisor { height: 1px; background: var(--border); margin: 24px 0 18px; }
+.geracaoTitulo { font-size: 14px; font-weight: 600; color: var(--text-2); margin-bottom: 16px; }
+.idadeLegendaSub { color: var(--text-3); font-weight: 400; font-size: 11px; }

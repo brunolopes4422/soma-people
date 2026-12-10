@@ -1,0 +1,1178 @@
+.page { max-width: 860px; }
+
+.voltar {
+  font-size: 12px; color: var(--text-3); background: none;
+  border: none; cursor: pointer; padding: 0; margin-bottom: 1rem;
+  font-family: var(--font); transition: color 0.12s;
+}
+.voltar:hover { color: var(--text); }
+
+/* Cabeçalho */
+.cabecalho {
+  display: flex; align-items: flex-start; gap: 1rem;
+  margin-bottom: 1.5rem;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+}
+
+.avatarWrap {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--purple-bg); color: var(--purple);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 600; flex-shrink: 0; overflow: hidden;
+}
+.avatarImg { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+
+
+.cabecalhoInfo { flex: 1; }
+.nome   { font-size: 20px; font-weight: 500; color: var(--text); }
+.cargo  { font-size: 13px; color: var(--text-2); margin-top: 2px; }
+
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag {
+  font-size: 11px; padding: 2px 8px;
+  border-radius: 100px; border: 0.5px solid var(--border);
+  color: var(--text-3); background: var(--bg);
+}
+.tag_ativo     { background: var(--green-bg); color: var(--green); border-color: transparent; }
+.tag_afastado  { background: var(--amber-bg); color: var(--amber); border-color: transparent; }
+.tag_desligado { background: var(--red-bg);   color: var(--red);   border-color: transparent; }
+.tagScore      { background: var(--purple-bg); color: var(--purple); border-color: transparent; }
+
+.btnEditar {
+  padding: 7px 16px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--text-2);
+  font-size: 12px; font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap;
+}
+.btnEditar:hover { background: var(--bg); color: var(--text); }
+
+/* Abas */
+.abas {
+  display: flex; gap: 2px;
+  margin-bottom: 1rem;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.aba {
+  padding: 8px 14px;
+  background: none; border: none; border-bottom: 2px solid transparent;
+  font-size: 13px; color: var(--text-3);
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap;
+}
+.aba:hover { color: var(--text-2); }
+.abaActive { color: var(--text); border-bottom-color: var(--accent); font-weight: 500; }
+.lock { font-size: 10px; margin-left: 4px; }
+
+/* Conteúdo */
+.conteudo {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-height: 300px;
+}
+
+.secao { padding: 1.25rem; display: flex; flex-direction: column; gap: 12px; }
+
+.secaoTitulo {
+  font-size: 11px; font-weight: 500; color: var(--text-3);
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.campo { display: flex; flex-direction: column; gap: 3px; }
+.campoFull { grid-column: 1 / -1; }
+.campoLabel { font-size: 11px; color: var(--text-3); font-weight: 500; }
+.campoValor { font-size: 13px; color: var(--text); }
+.campoVazio { font-style: italic; color: var(--text-3); }
+
+.divisor { border: none; border-top: 0.5px solid var(--border); margin: 4px 0; }
+
+.sonhoBox {
+  background: var(--bg); border-left: 2px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 10px 14px;
+}
+.sonhoLabel { font-size: 10px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+.sonhoTexto { font-size: 13px; color: var(--text-2); font-style: italic; }
+
+.alertaRestrito {
+  background: var(--amber-bg); color: var(--amber);
+  border-radius: var(--radius-sm); padding: 8px 12px;
+  font-size: 12px; margin-bottom: 8px;
+}
+
+/* Skills */
+.perfisGrid {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px;
+  margin-bottom: 1rem;
+}
+.perfilCard {
+  background: var(--bg); border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+}
+.perfilIcon  { font-size: 20px; }
+.perfilLabel { font-size: 11px; color: var(--text-2); font-weight: 500; }
+.perfilBadge {
+  font-size: 10px; padding: 2px 8px;
+  border-radius: 100px; font-weight: 500;
+}
+.aptoSim     { background: var(--green-bg); color: var(--green); }
+.aptoParcial { background: var(--amber-bg); color: var(--amber); }
+.aptoNao     { background: var(--red-bg);   color: var(--red);   }
+.aptoNeutro  { background: var(--bg);       color: var(--text-3); }
+
+.perfilIABox {
+  background: var(--bg); border-left: 2px solid var(--purple);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 12px 14px; margin-bottom: 0.5rem;
+}
+.texto { font-size: 13px; color: var(--text-2); line-height: 1.6; }
+.recCargo { font-size: 12px; color: var(--text-2); margin-top: 6px; }
+.recCargo strong { color: var(--text); }
+
+.chipRow { display: flex; flex-wrap: wrap; gap: 4px; }
+.chipVerde { font-size: 11px; padding: 2px 8px; border-radius: 100px; background: var(--green-bg); color: var(--green); }
+.chipAmbar { font-size: 11px; padding: 2px 8px; border-radius: 100px; background: var(--amber-bg); color: var(--amber); }
+
+.skillGrupo { margin-bottom: 1rem; }
+.skillRow   { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.skillLabel { font-size: 12px; color: var(--text-2); width: 190px; flex-shrink: 0; }
+.slider     { flex: 1; }
+.skillBar   { flex: 1; height: 6px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.skillFill  { height: 100%; border-radius: 100px; transition: width 0.3s; }
+.fill_alto  { background: var(--green); }
+.fill_medio { background: var(--amber); }
+.fill_baixo { background: var(--red);   }
+.fill_zero  { background: var(--border); }
+.skillNum   { font-size: 12px; width: 28px; text-align: right; font-family: var(--mono); }
+.num_alto   { color: var(--green); }
+.num_medio  { color: var(--amber); }
+.num_baixo  { color: var(--red);   }
+.num_zero   { color: var(--text-3); }
+
+.skillAcoes {
+  display: flex; gap: 8px;
+  padding-top: 1rem; border-top: 0.5px solid var(--border);
+}
+
+.btnSalvarSkills {
+  padding: 8px 18px; background: var(--accent); color: var(--accent-fg);
+  border: none; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 500; font-family: var(--font);
+  cursor: pointer; transition: opacity 0.15s;
+}
+.btnSalvarSkills:hover:not(:disabled) { opacity: 0.85; }
+.btnSalvarSkills:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btnAnalisarIA {
+  padding: 8px 18px; background: var(--purple-bg);
+  border: 0.5px solid rgba(139,92,246,0.3);
+  border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 500; color: var(--purple);
+  font-family: var(--font); cursor: pointer; transition: background 0.12s;
+}
+.btnAnalisarIA:hover:not(:disabled) { background: rgba(139,92,246,0.18); }
+.btnAnalisarIA:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* PDI */
+.pdiHeader { display: flex; align-items: center; justify-content: space-between; }
+.pdiAcoes  { display: flex; gap: 6px; }
+.btnAdd {
+  padding: 5px 12px; background: none;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  font-size: 12px; color: var(--text-2);
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnAdd:hover { background: var(--bg); color: var(--text); }
+
+.avaliacaoCard {
+  border-left: 2px solid var(--border-md);
+  padding: 8px 12px; margin-bottom: 6px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.aval_elogio   { border-left-color: var(--green); background: var(--green-bg); }
+.aval_avaliacao { border-left-color: var(--accent); background: var(--bg); }
+
+.avaliacaoHeader {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 4px;
+}
+.avaliacaoAutor { font-size: 12px; font-weight: 500; color: var(--text); }
+.avaliacaoTipo  {
+  font-size: 10px; padding: 1px 6px; border-radius: 100px;
+  background: var(--bg); color: var(--text-3); text-transform: uppercase;
+}
+.avaliacaoData  { font-size: 11px; color: var(--text-3); margin-left: auto; }
+.avaliacaoTexto { font-size: 13px; color: var(--text-2); line-height: 1.55; }
+
+.pdiBox {
+  background: var(--bg); border-radius: var(--radius-sm);
+  padding: 12px; border: 0.5px solid var(--border);
+}
+.pdiTexto { font-size: 13px; color: var(--text-2); white-space: pre-wrap; line-height: 1.6; }
+
+.vazio { font-size: 13px; color: var(--text-3); font-style: italic; }
+
+/* Modal */
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100;
+}
+.modal {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.5rem;
+  width: 100%; max-width: 480px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.modalTitulo { font-size: 15px; font-weight: 500; color: var(--text); }
+.modalTextarea {
+  padding: 10px; border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm); font-size: 13px;
+  color: var(--text); background: var(--bg);
+  font-family: var(--font); outline: none; resize: vertical;
+}
+.modalTextarea:focus { border-color: var(--accent); }
+.modalAcoes { display: flex; gap: 8px; }
+
+.btnCancelar {
+  padding: 8px 16px; background: none;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  font-size: 13px; color: var(--text-2);
+  font-family: var(--font); cursor: pointer;
+}
+
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* Avaliação editável */
+.avaliacaoAcoes { display: flex; gap: 4px; margin-left: auto; }
+.btnAvalAcao { background: none; border: none; cursor: pointer; font-size: 13px; padding: 2px 5px; border-radius: var(--radius-sm); color: var(--text-3); transition: all 0.12s; font-family: var(--font); }
+.btnAvalAcao:hover { background: var(--bg); color: var(--text); }
+.avaliacaoEdit { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+.avaliacaoTextarea { padding: 8px 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--bg); font-family: var(--font); outline: none; resize: vertical; }
+.avaliacaoTextarea:focus { border-color: var(--accent); }
+.avaliacaoEditAcoes { display: flex; gap: 6px; }
+
+/* PDI editor */
+.pdiEditor { display: flex; flex-direction: column; gap: 8px; }
+.pdiTextarea { padding: 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--bg); font-family: var(--font); outline: none; resize: vertical; line-height: 1.6; }
+.pdiTextarea:focus { border-color: var(--accent); }
+.pdiEditorAcoes { display: flex; gap: 8px; }
+.btnCancelar { padding: 8px 14px; background: none; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer; }
+
+/* Anotações comportamentais */
+.anotacoesHeader { display: flex; flex-direction: column; gap: 2px; }
+.anotacoesDesc { font-size: 11px; color: var(--text-3); }
+.anotacaoCard { background: var(--bg); border: 0.5px solid var(--border); border-left: 2px solid var(--purple); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 10px 12px; }
+.anotacaoHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.anotacaoAutor  { font-size: 12px; font-weight: 500; color: var(--text); }
+.anotacaoPerfil { font-size: 10px; padding: 1px 6px; border-radius: 100px; background: var(--purple-bg); color: var(--purple); }
+.anotacaoData   { font-size: 11px; color: var(--text-3); margin-left: auto; }
+.anotacaoTexto  { font-size: 13px; color: var(--text-2); line-height: 1.6; white-space: pre-wrap; }
+.novaAnotacao   { display: flex; flex-direction: column; gap: 8px; padding-top: 0.5rem; border-top: 0.5px solid var(--border); }
+.novaAnotacaoInput { padding: 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--bg); font-family: var(--font); outline: none; resize: vertical; }
+.novaAnotacaoInput:focus { border-color: var(--accent); }
+
+/* Teste sem dados */
+.testeSemDados { background: var(--bg); border: 0.5px dashed var(--border-md); border-radius: var(--radius-sm); padding: 12px 16px; }
+.testeSemDados p { font-size: 13px; color: var(--text-3); }
+
+/* Reset testes */
+.btnResetTeste { margin-left: auto; background: none; border: none; cursor: pointer; font-size: 14px; padding: 2px 6px; border-radius: var(--radius-sm); color: var(--text-3); transition: all 0.12s; }
+.btnResetTeste:hover { color: var(--red); background: var(--red-bg); }
+.resetArea { padding-top: 1rem; border-top: 0.5px solid var(--border); display: flex; flex-direction: column; gap: 10px; }
+.resetBtns { display: flex; gap: 8px; flex-wrap: wrap; }
+.btnReset  { padding: 6px 14px; background: none; border: 0.5px solid var(--red-border); border-radius: var(--radius-sm); font-size: 12px; color: var(--red); font-family: var(--font); cursor: pointer; transition: background 0.12s; }
+.btnReset:hover { background: var(--red-bg); }
+
+
+
+.btnVerFicha {
+  padding: 6px 12px;
+  background: var(--green-bg);
+  border: 0.5px solid var(--green-border);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--green);
+  font-family: var(--font);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.12s;
+}
+.btnVerFicha:hover { background: rgba(26,122,74,0.15); }
+
+.btnPDF {
+  padding: 6px 12px;
+  background: var(--accent-bg);
+  border: 0.5px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--accent-2);
+  font-family: var(--font);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.12s;
+}
+.btnPDF:hover { background: rgba(201,168,76,0.18); }
+
+/* Legenda skills */
+.legendaSkills {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.legendaTitulo { font-size: 11px; font-weight: 500; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.legendaItens  { display: flex; gap: 12px; flex-wrap: wrap; }
+.legendaItem   { display: flex; align-items: center; gap: 5px; }
+.legendaPonto  { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.legendaRange  { font-size: 11px; font-weight: 600; color: var(--text-2); }
+.legendaLabel  { font-size: 11px; color: var(--text-3); }
+
+.analiseIntegradaWrap  { display: flex; flex-direction: column; gap: 10px; padding: 1rem; background: var(--bg); border: 0.5px solid var(--border); border-radius: var(--radius-lg); }
+.analiseIntegradaHeader { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.analiseIntegradaBox   { display: flex; flex-direction: column; gap: 12px; }
+.infoRow  { display: flex; gap: 10px; padding: 8px 0; border-top: 0.5px solid var(--border); }
+.infoLabel { font-size: 12px; color: var(--text-3); width: 130px; flex-shrink: 0; }
+.infoValor { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+
+/* ════════════════════════════════════════════════
+   COLE ISTO NO FINAL DO FichaColaborador.module.css
+   ════════════════════════════════════════════════ */
+
+/* Tag dossiê no cabeçalho */
+.tagAnaliseColab {
+  background: rgba(37,99,235,0.10); color: #2563EB;
+  border-color: transparent;
+  font-size: 11px; padding: 2px 8px; border-radius: 100px;
+}
+
+/* Aba Análise completa — estado vazio */
+.analiseVazia {
+  background: var(--bg); border: 0.5px dashed var(--accent-border);
+  border-radius: var(--radius-lg); padding: 2rem;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 12px; text-align: center;
+}
+.analiseVaziaTitulo { font-size: 16px; font-weight: 600; color: var(--text); }
+.analiseVaziaDesc   { font-size: 13px; color: var(--text-2); line-height: 1.6; max-width: 480px; }
+.analiseVaziaItens  { display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.analiseVaziaItens span { font-size: 13px; color: var(--text-2); }
+.btnGerarAnalise {
+  padding: 11px 28px; background: var(--soma-blue); color: #fff;
+  border: none; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 500; font-family: var(--font);
+  cursor: pointer; transition: opacity 0.15s; margin-top: 4px;
+}
+.btnGerarAnalise:hover:not(:disabled) { opacity: 0.85; }
+.btnGerarAnalise:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Conteúdo do dossiê */
+.analiseConteudo { display: flex; flex-direction: column; gap: 12px; }
+.analiseHeader { display: flex; align-items: center; justify-content: space-between; }
+.analiseTituloPrincipal { font-size: 16px; font-weight: 600; color: var(--text); }
+.btnReanalisar {
+  padding: 6px 14px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm); font-size: 12px; color: var(--text-2);
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnReanalisar:hover:not(:disabled) { background: var(--bg); }
+.btnReanalisar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.analiseResumo {
+  background: var(--accent-bg); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 12px 16px; display: flex; flex-direction: column; gap: 6px;
+}
+.analiseGrid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.analiseBox {
+  background: var(--bg); border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm); padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.analiseSecTitulo { font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+.analiseTexto   { font-size: 13px; color: var(--text-2); line-height: 1.65; }
+.analiseTextoSm { font-size: 12px; color: var(--text-2); line-height: 1.6; }
+
+.fitBadge  { font-size: 12px; padding: 3px 12px; border-radius: 100px; font-weight: 600; align-self: flex-start; }
+.fit_green { background: var(--green-bg); color: var(--green); }
+.fit_amber { background: var(--amber-bg); color: var(--amber); }
+.fit_red   { background: var(--red-bg);   color: var(--red);   }
+
+.chipCol { display: flex; flex-direction: column; gap: 5px; }
+.chipAzul     { font-size: 11px; padding: 3px 8px; border-radius: 100px; background: var(--blue-bg); color: var(--blue); align-self: flex-start; }
+.chipVermelho { font-size: 11px; padding: 3px 8px; border-radius: 100px; background: var(--red-bg); color: var(--red); align-self: flex-start; }
+
+.infoItem  { display: flex; flex-direction: column; gap: 3px; padding: 8px 10px; background: var(--surface); border-radius: var(--radius-sm); border: 0.5px solid var(--border); }
+.infoLabel { font-size: 10px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.infoValor { font-size: 12px; color: var(--text-2); line-height: 1.5; }
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO FichaColaborador.module.css
+   Painel DISC visual + Fit + botão relatório
+   ════════════════════════════════════════════════════ */
+
+.discPainel {
+  background: var(--surface, #fff);
+  border: 0.5px solid var(--border, #E8E4DE);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.discPainelHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px;
+}
+.discPainelTitulo { font-size: 15px; font-weight: 600; color: var(--text, #2A2A2A); }
+.discPainelPred   { font-size: 13px; color: var(--text-2, #6B655C); }
+
+/* Barras D I S C */
+.discBarras { display: flex; flex-direction: column; gap: 10px; }
+.discBarraRow { display: flex; align-items: center; gap: 10px; }
+.discBarraLetra { font-size: 16px; font-weight: 700; width: 18px; flex-shrink: 0; text-align: center; }
+.discBarraNome  { font-size: 12px; color: var(--text-2, #6B655C); width: 92px; flex-shrink: 0; }
+.discBarraTrilho { flex: 1; height: 10px; background: var(--bg, #F5F4F2); border-radius: 100px; overflow: hidden; }
+.discBarraFill   { height: 100%; border-radius: 100px; transition: width 0.5s ease; }
+.discBarraPct    { font-size: 13px; font-weight: 600; color: var(--text, #2A2A2A); width: 40px; text-align: right; flex-shrink: 0; }
+
+/* Traits (o que cada letra representa) */
+.discTraits {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  background: var(--bg, #F7F5F2); border-radius: 10px; padding: 12px;
+}
+.discTraitItem { display: flex; align-items: flex-start; gap: 8px; }
+.discTraitLetra {
+  width: 20px; height: 20px; border-radius: 50%; color: #fff;
+  font-size: 11px; font-weight: 700; display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0;
+}
+.discTraitTexto { font-size: 11px; color: var(--text-2, #6B655C); line-height: 1.45; }
+
+/* Fit com a função */
+.fitBox {
+  background: var(--bg, #F7F5F2);
+  border-radius: 10px; padding: 14px;
+  border-left: 3px solid var(--accent, #C9A84C);
+}
+.fitHeaderDisc {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 6px;
+}
+.fitTitulo { font-size: 14px; font-weight: 600; color: var(--text, #2A2A2A); }
+.fitPctBadge { font-size: 13px; font-weight: 700; padding: 3px 12px; border-radius: 100px; }
+.fitLeitura { font-size: 13px; color: var(--text-2, #6B655C); line-height: 1.6; margin: 0; }
+
+.fitAlto  { background: rgba(26,122,74,0.12);  color: #1A7A4A; }
+.fitMedio { background: rgba(176,125,32,0.12); color: #B07D20; }
+.fitBaixo { background: rgba(192,48,48,0.12);  color: #C03030; }
+
+/* Sugestões de função */
+.sugestoesBox { display: flex; flex-direction: column; gap: 8px; }
+.sugestoesTitulo { font-size: 11px; font-weight: 600; color: var(--text-3, #8C8680); text-transform: uppercase; letter-spacing: 0.05em; }
+.sugestoesGrid { display: flex; gap: 8px; flex-wrap: wrap; }
+.sugestaoCard {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface, #fff); border: 0.5px solid var(--border, #E8E4DE);
+  border-radius: 100px; padding: 5px 12px;
+}
+.sugestaoNome { font-size: 12px; color: var(--text, #2A2A2A); }
+.sugestaoFit  { font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 100px; }
+
+@media (max-width: 480px) {
+  .discTraits { grid-template-columns: 1fr; }
+  .discBarraNome { width: 70px; font-size: 11px; }
+}
+
+/* Botão "Ver relatório completo" dentro do painel DISC */
+.btnRelDisc {
+  padding: 5px 12px; background: #1E2B4A; color: #fff;
+  border: none; border-radius: 8px; font-size: 12px;
+  cursor: pointer; font-family: inherit; white-space: nowrap;
+  transition: opacity 0.15s;
+}
+.btnRelDisc:hover { opacity: 0.88; }
+
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO FichaColaborador.module.css
+   Upload de foto no avatar
+   ════════════════════════════════════════════════════ */
+
+/* garante que o avatar seja âncora pro botão de câmera */
+.avatarWrap { position: relative; }
+
+.avatarUpload {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #1E2B4A;
+  color: #fff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid var(--surface, #fff);
+  transition: transform 0.12s, background 0.12s;
+}
+.avatarUpload:hover { transform: scale(1.1); background: #C9A84C; }
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO FichaColaborador.module.css
+   Score baseado em DISC + tooltip + recalcular
+   ════════════════════════════════════════════════════ */
+
+/* Tag de score com ícone de info (tooltip nativo via title) */
+.scoreComTip { cursor: help; }
+.scoreInfoIcon { font-size: 11px; opacity: 0.7; margin-left: 2px; }
+
+/* Box de score na aba comportamental */
+.scoreBox {
+  background: var(--bg, #F7F5F2);
+  border: 0.5px solid var(--border, #E8E4DE);
+  border-radius: 12px;
+  padding: 16px;
+}
+.scoreBoxTopo { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.scoreNumeroWrap { display: flex; align-items: baseline; gap: 2px; }
+.scoreNumero { font-size: 34px; font-weight: 700; color: var(--soma-blue, #1E2B4A); line-height: 1; }
+.scoreDe { font-size: 14px; color: var(--text-3, #8C8680); font-weight: 500; }
+.scoreTextoWrap { display: flex; flex-direction: column; flex: 1; min-width: 180px; }
+.scoreTitulo { font-size: 13px; font-weight: 600; color: var(--text, #2A2A2A); }
+.scoreExplica { font-size: 12px; color: var(--text-2, #6B655C); line-height: 1.5; margin-top: 2px; }
+.btnRecalcular {
+  padding: 7px 14px; background: var(--surface, #fff);
+  border: 0.5px solid var(--border-md, #E0DCD4); border-radius: 8px;
+  font-size: 12px; color: var(--text-2, #6B655C); cursor: pointer;
+  font-family: inherit; white-space: nowrap; transition: border-color 0.12s;
+}
+.btnRecalcular:hover:not(:disabled) { border-color: var(--accent, #C9A84C); color: var(--accent-2, #B8973D); }
+.btnRecalcular:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.scoreDetalhes {
+  margin: 12px 0 0; padding: 12px 0 0; list-style: none;
+  border-top: 0.5px solid var(--border, #E8E4DE);
+  display: flex; flex-direction: column; gap: 5px;
+}
+.scoreDetalhes li {
+  font-size: 12px; color: var(--text-2, #6B655C); padding-left: 16px; position: relative;
+}
+.scoreDetalhes li::before { content: '•'; position: absolute; left: 4px; color: var(--accent, #C9A84C); }
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL DO FichaColaborador.module.css
+   Divisores e títulos de subseção (documentos, endereço, banco)
+   ════════════════════════════════════════════════════ */
+
+.divisor {
+  height: 0.5px;
+  background: var(--border, #E8E4DE);
+  margin: 22px 0 18px;
+}
+.secaoTitulo {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-2, #B8973D);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 14px;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════
+   COLE ISTO NO FINAL de src/pages/FichaColaborador.module.css
+   Corrige o alinhamento dos botões do cabeçalho + menu de links
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Container dos botões de ação — mantém tudo alinhado à direita,
+   quebra linha com elegância em telas menores */
+.cabecalhoAcoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+/* Botões de ação padronizados */
+.cabecalhoAcoes .btnPDF,
+.cabecalhoAcoes .btnEditar {
+  padding: 7px 14px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+  line-height: 1;
+}
+.cabecalhoAcoes .btnPDF:hover,
+.cabecalhoAcoes .btnEditar:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-2, #B8973D);
+}
+
+/* Menu "+ Links" */
+.menuWrap { position: relative; }
+.btnMais {
+  padding: 7px 14px;
+  border: 0.5px solid var(--accent-2, #B8973D);
+  border-radius: var(--radius-sm);
+  background: var(--accent-bg, #FBF7EC);
+  color: var(--accent-2, #B8973D);
+  font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap; line-height: 1;
+}
+.btnMais:hover { background: var(--accent-2, #B8973D); color: #fff; }
+
+/* Backdrop invisível para fechar ao clicar fora */
+.menuBackdrop {
+  position: fixed; inset: 0; z-index: 40;
+}
+
+/* Dropdown de ações */
+.menuDropdown {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 50;
+  background: var(--surface);
+  border: 0.5px solid var(--border-md);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 6px;
+  min-width: 210px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; text-align: left;
+  padding: 10px 12px;
+  border: none; background: none;
+  border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  cursor: pointer; transition: background 0.12s;
+}
+.menuItem:hover:not(:disabled) { background: var(--bg); }
+.menuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menuDivisor { height: 0.5px; background: var(--border); margin: 4px 0; }
+.menuLabel {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3);
+  padding: 4px 12px 2px;
+}
+
+/* Em telas estreitas, os botões vão para baixo do nome, alinhados à esquerda */
+@media (max-width: 640px) {
+  .cabecalho { flex-wrap: wrap; }
+  .cabecalhoAcoes { justify-content: flex-start; width: 100%; margin-top: 10px; }
+  .menuDropdown { right: auto; left: 0; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   COLE ISTO NO FINAL de src/pages/FichaColaborador.module.css
+   Corrige o alinhamento dos botões do cabeçalho + menu de links
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Container dos botões de ação — mantém tudo alinhado à direita,
+   quebra linha com elegância em telas menores */
+.cabecalhoAcoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+/* Botões de ação padronizados */
+.cabecalhoAcoes .btnPDF,
+.cabecalhoAcoes .btnEditar {
+  padding: 7px 14px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+  line-height: 1;
+}
+.cabecalhoAcoes .btnPDF:hover,
+.cabecalhoAcoes .btnEditar:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-2, #B8973D);
+}
+
+/* Menu "+ Links" */
+.menuWrap { position: relative; }
+.btnMais {
+  padding: 7px 14px;
+  border: 0.5px solid var(--accent-2, #B8973D);
+  border-radius: var(--radius-sm);
+  background: var(--accent-bg, #FBF7EC);
+  color: var(--accent-2, #B8973D);
+  font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap; line-height: 1;
+}
+.btnMais:hover { background: var(--accent-2, #B8973D); color: #fff; }
+
+/* Backdrop invisível para fechar ao clicar fora */
+.menuBackdrop {
+  position: fixed; inset: 0; z-index: 40;
+}
+
+/* Dropdown de ações */
+.menuDropdown {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 50;
+  background: var(--surface);
+  border: 0.5px solid var(--border-md);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 6px;
+  min-width: 210px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; text-align: left;
+  padding: 10px 12px;
+  border: none; background: none;
+  border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  cursor: pointer; transition: background 0.12s;
+}
+.menuItem:hover:not(:disabled) { background: var(--bg); }
+.menuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menuDivisor { height: 0.5px; background: var(--border); margin: 4px 0; }
+.menuLabel {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3);
+  padding: 4px 12px 2px;
+}
+
+/* Em telas estreitas, os botões vão para baixo do nome, alinhados à esquerda */
+@media (max-width: 640px) {
+  .cabecalho { flex-wrap: wrap; }
+  .cabecalhoAcoes { justify-content: flex-start; width: 100%; margin-top: 10px; }
+  .menuDropdown { right: auto; left: 0; }
+}
+
+/* Selo "veio do banco de talentos" */
+.tagBanco {
+  font-size: 11px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  background: #FBF7EC; color: #B8973D;
+  border: 0.5px solid #EFE7D0;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   COLE ISTO NO FINAL de src/pages/FichaColaborador.module.css
+   Corrige o alinhamento dos botões do cabeçalho + menu de links
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Container dos botões de ação — mantém tudo alinhado à direita,
+   quebra linha com elegância em telas menores */
+.cabecalhoAcoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+/* Botões de ação padronizados */
+.cabecalhoAcoes .btnPDF,
+.cabecalhoAcoes .btnEditar {
+  padding: 7px 14px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+  line-height: 1;
+}
+.cabecalhoAcoes .btnPDF:hover,
+.cabecalhoAcoes .btnEditar:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-2, #B8973D);
+}
+
+/* Menu "+ Links" */
+.menuWrap { position: relative; }
+.btnMais {
+  padding: 7px 14px;
+  border: 0.5px solid var(--accent-2, #B8973D);
+  border-radius: var(--radius-sm);
+  background: var(--accent-bg, #FBF7EC);
+  color: var(--accent-2, #B8973D);
+  font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap; line-height: 1;
+}
+.btnMais:hover { background: var(--accent-2, #B8973D); color: #fff; }
+
+/* Backdrop invisível para fechar ao clicar fora */
+.menuBackdrop {
+  position: fixed; inset: 0; z-index: 40;
+}
+
+/* Dropdown de ações */
+.menuDropdown {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 50;
+  background: var(--surface);
+  border: 0.5px solid var(--border-md);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 6px;
+  min-width: 210px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; text-align: left;
+  padding: 10px 12px;
+  border: none; background: none;
+  border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  cursor: pointer; transition: background 0.12s;
+}
+.menuItem:hover:not(:disabled) { background: var(--bg); }
+.menuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menuDivisor { height: 0.5px; background: var(--border); margin: 4px 0; }
+.menuLabel {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3);
+  padding: 4px 12px 2px;
+}
+
+/* Em telas estreitas, os botões vão para baixo do nome, alinhados à esquerda */
+@media (max-width: 640px) {
+  .cabecalho { flex-wrap: wrap; }
+  .cabecalhoAcoes { justify-content: flex-start; width: 100%; margin-top: 10px; }
+  .menuDropdown { right: auto; left: 0; }
+}
+
+/* Selo "veio do banco de talentos" */
+.tagBanco {
+  font-size: 11px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  background: #FBF7EC; color: #B8973D;
+  border: 0.5px solid #EFE7D0;
+}
+
+/* ── Seção "Como me tratar" ─────────────────────────── */
+.comoTratarHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.btnEditarPref {
+  padding: 5px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  background: var(--surface); color: var(--text-2); font-size: 12px;
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnEditarPref:hover { background: var(--bg); border-color: var(--accent-2, #B8973D); color: var(--accent-2, #B8973D); }
+
+.comoTratarVazio { font-size: 13px; color: var(--text-3); font-style: italic; line-height: 1.5; }
+
+.comoTratarGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.comoTratarCol { }
+.comoTratarSub { font-size: 12px; font-weight: 600; color: var(--text-3); margin-bottom: 8px; }
+.comoTratarLista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.itemGosta, .itemNaoGosta {
+  font-size: 13px; padding: 8px 12px; border-radius: 8px; line-height: 1.4;
+}
+.itemGosta { background: #E8F5EE; color: #1A7A4A; }
+.itemNaoGosta { background: #FBECEC; color: #C03030; }
+
+.comoTratarObs { margin-top: 14px; }
+.comoTratarObsTexto {
+  font-size: 13px; color: var(--text-2); line-height: 1.6;
+  padding: 12px; background: var(--bg); border-radius: 10px;
+}
+.comoTratarOrigem { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 10px; }
+
+.comoTratarEdicao { display: flex; flex-direction: column; }
+.inputPref {
+  width: 100%; padding: 9px 12px; margin-bottom: 8px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); box-sizing: border-box;
+}
+.inputPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.textareaPref {
+  width: 100%; padding: 9px 12px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); resize: vertical; box-sizing: border-box;
+}
+.textareaPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.comoTratarBotoes { display: flex; gap: 8px; margin-top: 14px; }
+.btnSalvarPref {
+  padding: 9px 20px; background: var(--soma-blue, #1E2B4A); color: #fff;
+  border: none; border-radius: 8px; font-size: 13px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+}
+.btnSalvarPref:disabled { opacity: 0.6; }
+.btnCancelarPref {
+  padding: 9px 20px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+
+@media (max-width: 560px) { .comoTratarGrid { grid-template-columns: 1fr; } }
+
+/* ═══════════════════════════════════════════════════════════════
+   COLE ISTO NO FINAL de src/pages/FichaColaborador.module.css
+   Corrige o alinhamento dos botões do cabeçalho + menu de links
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Container dos botões de ação — mantém tudo alinhado à direita,
+   quebra linha com elegância em telas menores */
+.cabecalhoAcoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+/* Botões de ação padronizados */
+.cabecalhoAcoes .btnPDF,
+.cabecalhoAcoes .btnEditar {
+  padding: 7px 14px;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+  line-height: 1;
+}
+.cabecalhoAcoes .btnPDF:hover,
+.cabecalhoAcoes .btnEditar:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-2, #B8973D);
+}
+
+/* Menu "+ Links" */
+.menuWrap { position: relative; }
+.btnMais {
+  padding: 7px 14px;
+  border: 0.5px solid var(--accent-2, #B8973D);
+  border-radius: var(--radius-sm);
+  background: var(--accent-bg, #FBF7EC);
+  color: var(--accent-2, #B8973D);
+  font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+  transition: all 0.12s; white-space: nowrap; line-height: 1;
+}
+.btnMais:hover { background: var(--accent-2, #B8973D); color: #fff; }
+
+/* Backdrop invisível para fechar ao clicar fora */
+.menuBackdrop {
+  position: fixed; inset: 0; z-index: 40;
+}
+
+/* Dropdown de ações */
+.menuDropdown {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 50;
+  background: var(--surface);
+  border: 0.5px solid var(--border-md);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 6px;
+  min-width: 210px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; text-align: left;
+  padding: 10px 12px;
+  border: none; background: none;
+  border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  cursor: pointer; transition: background 0.12s;
+}
+.menuItem:hover:not(:disabled) { background: var(--bg); }
+.menuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menuDivisor { height: 0.5px; background: var(--border); margin: 4px 0; }
+.menuLabel {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3);
+  padding: 4px 12px 2px;
+}
+
+/* Em telas estreitas, os botões vão para baixo do nome, alinhados à esquerda */
+@media (max-width: 640px) {
+  .cabecalho { flex-wrap: wrap; }
+  .cabecalhoAcoes { justify-content: flex-start; width: 100%; margin-top: 10px; }
+  .menuDropdown { right: auto; left: 0; }
+}
+
+/* Selo "veio do banco de talentos" */
+.tagBanco {
+  font-size: 11px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  background: #FBF7EC; color: #B8973D;
+  border: 0.5px solid #EFE7D0;
+}
+
+/* ── Seção "Como me tratar" ─────────────────────────── */
+.comoTratarHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.btnEditarPref {
+  padding: 5px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  background: var(--surface); color: var(--text-2); font-size: 12px;
+  font-family: var(--font); cursor: pointer; transition: all 0.12s;
+}
+.btnEditarPref:hover { background: var(--bg); border-color: var(--accent-2, #B8973D); color: var(--accent-2, #B8973D); }
+
+.comoTratarVazio { font-size: 13px; color: var(--text-3); font-style: italic; line-height: 1.5; }
+
+.comoTratarGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.comoTratarCol { }
+.comoTratarSub { font-size: 12px; font-weight: 600; color: var(--text-3); margin-bottom: 8px; }
+.comoTratarLista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.itemGosta, .itemNaoGosta {
+  font-size: 13px; padding: 8px 12px; border-radius: 8px; line-height: 1.4;
+}
+.itemGosta { background: #E8F5EE; color: #1A7A4A; }
+.itemNaoGosta { background: #FBECEC; color: #C03030; }
+
+.comoTratarObs { margin-top: 14px; }
+.comoTratarObsTexto {
+  font-size: 13px; color: var(--text-2); line-height: 1.6;
+  padding: 12px; background: var(--bg); border-radius: 10px;
+}
+.comoTratarOrigem { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 10px; }
+
+.comoTratarEdicao { display: flex; flex-direction: column; }
+.inputPref {
+  width: 100%; padding: 9px 12px; margin-bottom: 8px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); box-sizing: border-box;
+}
+.inputPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.textareaPref {
+  width: 100%; padding: 9px 12px;
+  border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); resize: vertical; box-sizing: border-box;
+}
+.textareaPref:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+.comoTratarBotoes { display: flex; gap: 8px; margin-top: 14px; }
+.btnSalvarPref {
+  padding: 9px 20px; background: var(--soma-blue, #1E2B4A); color: #fff;
+  border: none; border-radius: 8px; font-size: 13px; font-weight: 600;
+  font-family: var(--font); cursor: pointer;
+}
+.btnSalvarPref:disabled { opacity: 0.6; }
+.btnCancelarPref {
+  padding: 9px 20px; background: none; border: 0.5px solid var(--border-md);
+  border-radius: 8px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+
+@media (max-width: 560px) { .comoTratarGrid { grid-template-columns: 1fr; } }
+
+/* ── Legibilidade dos textos longos (anotações, avaliações, comentários) ── */
+.avaliacaoTexto, .anotacaoTexto {
+  white-space: pre-wrap;    /* preserva parágrafos e quebras de linha */
+  word-break: break-word;
+  line-height: 1.7;
+}
+
+/* ── Aba Equipamentos (leitura do Inventário) ────────── */
+.listaSimples { display: flex; flex-direction: column; gap: 8px; }
+.itemSimples {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; background: var(--bg); border-radius: 10px; border: 0.5px solid var(--border);
+}
+.itemSimplesTitulo { font-size: 13px; font-weight: 600; color: var(--text); }
+.itemSimplesSub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.itemSimplesBadge {
+  font-size: 11px; font-weight: 600; color: #2563EB; background: #EEF2FB;
+  padding: 4px 10px; border-radius: 10px; white-space: nowrap; flex-shrink: 0;
+}
+.notaDiscreta { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+/* ── Aba Equipamentos (leitura do Inventário) ────────── */
+.listaSimples { display: flex; flex-direction: column; gap: 8px; }
+.itemSimples {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; background: var(--bg); border-radius: 10px; border: 0.5px solid var(--border);
+}
+.itemSimplesTitulo { font-size: 13px; font-weight: 600; color: var(--text); }
+.itemSimplesSub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.itemSimplesBadge {
+  font-size: 11px; font-weight: 600; color: #2563EB; background: #EEF2FB;
+  padding: 4px 10px; border-radius: 10px; white-space: nowrap; flex-shrink: 0;
+}
+.notaDiscreta { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+.itemSimplesLocal { color: var(--text-2); }
+.itemSimplesData { font-size: 11px; color: var(--text-3); flex-shrink: 0; }
+
+/* ── Aba Equipamentos (leitura do Inventário) ────────── */
+.listaSimples { display: flex; flex-direction: column; gap: 8px; }
+.itemSimples {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; background: var(--bg); border-radius: 10px; border: 0.5px solid var(--border);
+}
+.itemSimplesTitulo { font-size: 13px; font-weight: 600; color: var(--text); }
+.itemSimplesSub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.itemSimplesBadge {
+  font-size: 11px; font-weight: 600; color: #2563EB; background: #EEF2FB;
+  padding: 4px 10px; border-radius: 10px; white-space: nowrap; flex-shrink: 0;
+}
+.notaDiscreta { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 14px; }
+
+.itemSimplesLocal { color: var(--text-2); }
+.itemSimplesData { font-size: 11px; color: var(--text-3); flex-shrink: 0; }
+
+/* ── Correção: abas quebram linha em vez de estourar a tela ── */
+.abas {
+  flex-wrap: wrap !important;
+  row-gap: 6px;
+  overflow-x: visible !important;
+}
+.aba {
+  white-space: nowrap;
+}

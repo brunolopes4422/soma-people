@@ -1,0 +1,176 @@
+.page { padding: 24px 32px; max-width: 720px; margin: 0 auto; }
+.estado { padding: 40px; text-align: center; color: var(--text-3); }
+.header { margin-bottom: 20px; }
+.title { font-size: 22px; font-weight: 700; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-3); margin-top: 2px; }
+.vazio { font-size: 13px; color: var(--text-3); font-style: italic; padding: 8px 0; }
+.secaoTitulo { font-size: 13px; font-weight: 600; color: var(--text-2); margin: 22px 0 10px; text-transform: uppercase; letter-spacing: 0.04em; }
+.conteudo { display: flex; flex-direction: column; }
+
+/* Abas principais */
+.abas { display: flex; gap: 6px; margin-bottom: 18px; }
+.aba { padding: 8px 16px; border-radius: 20px; font-size: 13px; font-family: var(--font); cursor: pointer;
+  background: transparent; color: var(--text-2); border: 1px solid var(--border-md); }
+.abaAtiva { background: #C9A84C; color: #000; border-color: #C9A84C; font-weight: 600; }
+
+/* Busca */
+.inputBusca { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 0.5px solid var(--border-md);
+  border-radius: 12px; font-size: 14px; font-family: var(--font); margin-bottom: 14px; background: var(--surface); color: var(--text); }
+
+/* Grid de cards de colaboradores */
+.colabGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.colabCard { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 10px;
+  background: var(--surface); border: 0.5px solid var(--border); border-radius: 14px; cursor: pointer;
+  text-align: center; font-family: var(--font); }
+.colabCard:hover { border-color: #C9A84C; background: #FBF7EC; }
+.colabAvatar { width: 40px; height: 40px; border-radius: 50%; background: var(--soma-blue, #1E2B4A); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; flex-shrink: 0; }
+.colabNome { font-size: 12px; font-weight: 600; color: var(--text); line-height: 1.3; }
+.colabCargo { font-size: 10px; color: var(--text-3); }
+.colabBadge { font-size: 10px; color: var(--text-3); background: var(--bg); padding: 3px 9px; border-radius: 12px; margin-top: 2px; }
+
+/* Painel flutuante do perfil do colaborador */
+.painelPerfil { position: fixed; z-index: 101; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: calc(100% - 24px); max-width: 640px; height: 88vh; max-height: 780px;
+  background: var(--surface); border-radius: 18px; box-shadow: 0 24px 70px rgba(0,0,0,0.3);
+  display: flex; flex-direction: column; overflow: hidden; }
+.painelPerfilHeader { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 18px 22px; border-bottom: 0.5px solid var(--border); flex-shrink: 0; }
+.painelPerfilCorpo { flex: 1; overflow-y: auto; padding: 4px 22px 22px; }
+.btnFecharPainel { flex-shrink: 0; padding: 8px 16px; background: var(--bg); border: 0.5px solid var(--border-md);
+  border-radius: 10px; font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer; }
+.btnFecharPainel:hover { background: #FBECEC; color: #C03030; border-color: #F0B8B8; }
+
+.perfilHeader { display: flex; align-items: center; gap: 14px; }
+.colabAvatarGrande { width: 52px; height: 52px; border-radius: 50%; background: var(--soma-blue, #1E2B4A); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0; }
+.perfilNome { font-size: 17px; font-weight: 700; color: var(--text); }
+.perfilCargo { font-size: 12px; color: var(--text-3); margin-top: 1px; }
+
+/* Chips de resumo */
+.resumoChips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-2);
+  background: var(--bg); border: 0.5px solid var(--border); border-radius: 20px; padding: 6px 12px; }
+.chip strong { color: var(--text); }
+.chipRemover { border: none; background: none; color: var(--text-3); cursor: pointer; font-size: 11px; padding: 0; }
+.chipRemover:hover { color: #C03030; }
+
+/* Formulários */
+.formCard { background: var(--surface); border-radius: 14px; padding: 16px; border: 0.5px solid var(--border);
+  display: flex; flex-direction: column; gap: 10px; }
+.select { width: 100%; box-sizing: border-box; padding: 9px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); background: var(--surface); }
+.input { width: 100%; box-sizing: border-box; padding: 9px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text); background: var(--surface); }
+
+.tamanhoBotoes { display: flex; flex-wrap: wrap; gap: 6px; }
+.tamanhoBtn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 14px; border-radius: 8px;
+  cursor: pointer; font-family: var(--font); background: var(--bg); border: 2px solid var(--border); }
+.tamanhoBtnSel { background: #C9A84C30; border-color: #C9A84C; }
+.tamanhoBtnVazio { opacity: 0.45; cursor: not-allowed; }
+.tamanhoBtnLabel { font-size: 13px; font-weight: 600; color: var(--text); }
+.tamanhoBtnQtd { font-size: 10px; color: var(--text-3); }
+.tamanhoUnico { padding: 8px 14px; background: var(--bg); border-radius: 8px; font-size: 13px; color: var(--text); }
+
+.linhaQtdObs { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.stepper { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.stepperBtn { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border-md); background: var(--bg);
+  color: var(--text); font-size: 16px; cursor: pointer; font-family: var(--font); }
+.stepperNum { font-size: 15px; font-weight: 700; color: var(--text); min-width: 22px; text-align: center; }
+.stepperBtnSm { width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--border-md); background: var(--bg);
+  color: var(--text); font-size: 14px; cursor: pointer; font-family: var(--font); line-height: 1; }
+.stepperNumSm { font-size: 14px; font-weight: 700; min-width: 20px; text-align: center; color: var(--text); }
+.stepperInput { width: 40px; background: transparent; border: none; color: var(--text); font-size: 15px; font-weight: 700;
+  font-family: var(--font); outline: none; text-align: center; }
+
+.btnConfirmar { padding: 11px; background: var(--soma-blue, #1E2B4A); color: #fff; border: none;
+  border-radius: 10px; font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+.btnConfirmar:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Medida rápida */
+.medidaFormRapida { display: flex; gap: 8px; align-items: center; }
+.medidaFormRapida .select { flex: 1; }
+.btnSalvarPequeno { flex-shrink: 0; padding: 9px 14px; background: var(--soma-blue, #1E2B4A); color: #fff; border: none;
+  border-radius: 8px; font-size: 12px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+.btnSalvarPequeno:disabled { opacity: 0.5; }
+
+/* Histórico */
+.entregasList { display: flex; flex-direction: column; gap: 8px; }
+.entregaItem { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px; border: 0.5px solid var(--border); border-radius: 10px; background: var(--bg); flex-wrap: wrap; }
+.entregaInfo { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.entregaColab { font-size: 13px; font-weight: 600; color: var(--text); }
+.entregaDetalhe { font-size: 13px; font-weight: 500; color: var(--text); }
+.entregaObs { font-size: 11px; color: var(--text-3); font-style: italic; }
+.entregaMetaLinha { font-size: 11px; color: var(--text-3); }
+.btnCancelarVisivel { flex-shrink: 0; padding: 7px 14px; border-radius: 8px; font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer; background: #FBECEC; border: 0.5px solid #F0B8B8; color: #C03030; }
+.btnCancelarVisivel:hover { background: #C03030; color: #fff; border-color: #C03030; }
+
+/* Estoque & Itens */
+.estoqueTopo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+.estoqueTopoAcoes { display: flex; gap: 8px; }
+.subAbas { display: flex; gap: 6px; }
+.subAba { padding: 7px 16px; border-radius: 20px; font-size: 13px; font-family: var(--font); cursor: pointer;
+  background: transparent; color: var(--text-2); border: 1px solid var(--border-md); }
+.subAbaAtiva { background: #C9A84C; color: #000; border-color: #C9A84C; }
+.btnNovo { padding: 8px 16px; background: var(--soma-blue, #1E2B4A); color: #fff; border: none; border-radius: 10px;
+  font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+.itemCard { background: var(--surface); border-radius: 14px; padding: 16px; border: 0.5px solid var(--border); margin-bottom: 12px; }
+.itemCardHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+.itemNome { font-size: 15px; font-weight: 600; color: var(--text); display: block; }
+.itemTotal { font-size: 11px; color: var(--text-3); }
+.itemAcoes { display: flex; gap: 6px; flex-wrap: wrap; }
+.btnSecundario { padding: 6px 12px; border-radius: 8px; font-size: 12px; font-family: var(--font); cursor: pointer;
+  background: var(--bg); border: 0.5px solid var(--border-md); color: var(--text-2); white-space: nowrap; }
+.btnPerigo { padding: 6px 12px; border-radius: 8px; font-size: 12px; font-family: var(--font); cursor: pointer;
+  background: #FBECEC; border: 0.5px solid #F0B8B8; color: #C03030; }
+.btnPerigoSolido { padding: 9px 18px; border-radius: 8px; font-size: 13px; font-family: var(--font); cursor: pointer;
+  background: #C03030; border: none; color: #fff; }
+
+.qtdGrid { display: flex; flex-wrap: wrap; gap: 6px; }
+.qtdCelula { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 12px; min-width: 56px;
+  border-radius: 8px; border: 1px solid var(--border); text-align: center; }
+.qtdCelulaTamanho { font-size: 11px; font-weight: 600; color: var(--text-2); }
+.qtdCelulaNum { font-size: 17px; font-weight: 700; margin-top: 1px; }
+
+/* Lote */
+.loteLista { display: flex; flex-direction: column; gap: 6px; max-height: 300px; overflow-y: auto; }
+.lotePessoa { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px;
+  border-radius: 8px; background: var(--bg); border: 1px solid transparent; }
+.lotePessoaSel { background: #C9A84C15; border-color: #C9A84C40; }
+.lotePessoaNome { font-size: 13px; color: var(--text); flex: 1; }
+.loteResumo { font-size: 13px; color: var(--text); line-height: 1.6; }
+
+/* Modais */
+.backdrop { position: fixed; inset: 0; z-index: 100; background: rgba(30,43,74,0.45); backdrop-filter: blur(2px); }
+.modal { position: fixed; z-index: 101; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: calc(100% - 32px); max-width: 440px; max-height: 88vh; overflow-y: auto;
+  background: var(--surface); border-radius: 16px; padding: 22px; box-shadow: 0 20px 60px rgba(0,0,0,0.25); }
+.modalGrande { position: fixed; z-index: 101; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: calc(100% - 32px); max-width: 520px; max-height: 88vh; overflow-y: auto;
+  background: var(--surface); border-radius: 16px; padding: 22px; box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  display: flex; flex-direction: column; gap: 12px; }
+.modalTitulo { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.modalTexto { font-size: 13px; color: var(--text-2); margin-bottom: 4px; }
+.modalAviso { font-size: 12px; color: #1A7A4A; margin-bottom: 4px; }
+.modalAcoes { display: flex; gap: 8px; justify-content: flex-end; margin-top: 6px; }
+.btnCancelar { padding: 9px 16px; background: none; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer; }
+.btnSalvar { padding: 9px 18px; background: var(--soma-blue, #1E2B4A); color: #fff; border: none; border-radius: 8px;
+  font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+.btnSalvar:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.tipoBotoes { display: flex; gap: 8px; }
+.tipoBtn { flex: 1; padding: 9px 6px; border-radius: 8px; font-family: var(--font); cursor: pointer; font-size: 11px;
+  background: transparent; color: var(--text-2); border: 1px solid var(--border-md); }
+.tipoBtnSel { background: #C9A84C20; color: #9A7B2E; border-color: #C9A84C; }
+
+.estoqueModalGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
+.estoqueModalCelula { background: var(--bg); border-radius: 10px; padding: 12px 8px; border: 0.5px solid var(--border); text-align: center; }
+.estoqueModalTamanho { font-size: 12px; font-weight: 600; color: var(--text-2); display: block; margin-bottom: 8px; }
+
+@media (max-width: 640px) {
+  .page { padding: 16px; }
+  .linhaQtdObs { flex-direction: column; align-items: stretch; }
+}

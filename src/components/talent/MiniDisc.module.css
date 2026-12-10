@@ -1,0 +1,16 @@
+.miniDisc { display: flex; align-items: center; gap: 12px; }
+.semDisc { font-size: 11px; color: var(--text-3, #B0AA9F); font-style: italic; padding: 4px 0; }
+
+.barras { display: flex; gap: 4px; align-items: flex-end; height: 40px; }
+.barraCol { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 16px; }
+.barraTrilho {
+  width: 8px; height: 32px; background: var(--bg, #F0EDE8);
+  border-radius: 100px; display: flex; align-items: flex-end; overflow: hidden;
+}
+.barraFill { width: 100%; border-radius: 100px; min-height: 3px; transition: height 0.3s ease; }
+.barraLetra { font-size: 10px; font-weight: 700; line-height: 1; }
+
+.info { display: flex; flex-direction: column; gap: 2px; }
+.perfil { font-size: 12px; font-weight: 600; color: var(--text, #2A2A2A); }
+.funcao { font-size: 11px; color: var(--text-3, #8C8680); }
+.funcao strong { color: var(--text-2, #6B655C); }

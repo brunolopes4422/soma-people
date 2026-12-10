@@ -1,0 +1,98 @@
+/* ═══════════════════════════════════════════════════════════
+   SOMA PEOPLE — Design System
+   Tema: Claro | Identidade Soma Prime
+   ═══════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Fontes */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'DM Mono', monospace;
+
+  /* Cores base — tema claro */
+  --bg:        #F5F4F2;
+  --surface:   #FFFFFF;
+  --surface-2: #F0EEE9;
+  --border:    rgba(0,0,0,0.08);
+  --border-md: rgba(0,0,0,0.14);
+
+  /* Texto */
+  --text:   #1A1814;
+  --text-2: #4A4640;
+  --text-3: #8C8680;
+
+  /* Dourado Soma — cor principal */
+  --accent:    #C9A84C;
+  --accent-2:  #B8973D;
+  --accent-fg: #1A1814;
+  --accent-bg: rgba(201,168,76,0.10);
+  --accent-border: rgba(201,168,76,0.30);
+
+  /* Azul escuro Soma — cor secundária */
+  --soma-blue:    #1E2B4A;
+  --soma-blue-bg: rgba(30,43,74,0.08);
+
+  /* Estados */
+  --green:      #1A7A4A;
+  --green-bg:   rgba(26,122,74,0.08);
+  --green-border: rgba(26,122,74,0.20);
+
+  --amber:      #B07D20;
+  --amber-bg:   rgba(176,125,32,0.10);
+
+  --red:        #C03030;
+  --red-bg:     rgba(192,48,48,0.08);
+  --red-border: rgba(192,48,48,0.20);
+
+  --blue:       #2563EB;
+  --blue-bg:    rgba(37,99,235,0.08);
+
+  /* Purple mantido para badges comportamentais */
+  --purple:     #6D28D9;
+  --purple-bg:  rgba(109,40,217,0.08);
+
+  /* Raio e sombra */
+  --radius-sm: 8px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar suave */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.12); border-radius: 100px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.20); }
+
+/* Inputs globais */
+input, select, textarea, button {
+  font-family: var(--font);
+  font-size: 13px;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+}
+
+/* Links */
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-2); }
+
+@media print {
+  /* Esconde tudo exceto a página de PDF */
+  body > #root > div > aside,
+  body > #root > div > main > div:not(:has(.doc)) {
+    display: none !important;
+  }
+}

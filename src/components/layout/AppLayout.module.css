@@ -1,0 +1,305 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: var(--soma-blue);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Logo */
+.logoWrap {
+  padding: 20px 20px 16px;
+  border-bottom: 0.5px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Nav */
+.nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 0;
+}
+
+.navGrupo { margin-bottom: 4px; }
+
+.navGrupoLabel {
+  display: block;
+  font-size: 9px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.30);
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  padding: 8px 20px 4px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.60);
+  text-decoration: none;
+  transition: all 0.12s;
+  border-left: 2px solid transparent;
+}
+
+.navItem:hover {
+  color: rgba(255,255,255,0.90);
+  background: rgba(255,255,255,0.06);
+}
+
+.navAtivo {
+  color: var(--accent) !important;
+  background: rgba(201,168,76,0.10) !important;
+  border-left-color: var(--accent) !important;
+  font-weight: 500;
+}
+
+.navIcon { font-size: 14px; width: 18px; flex-shrink: 0; }
+
+/* Footer */
+.sidebarFooter {
+  padding: 12px 16px;
+  border-top: 0.5px solid rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  position: relative;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.userAvatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.userTexto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.userName {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.userPerfil {
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+}
+
+.btnSair {
+  background: none;
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-sm);
+  color: rgba(255,255,255,0.40);
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.12s;
+  flex-shrink: 0;
+}
+
+.btnSair:hover { color: rgba(255,255,255,0.80); border-color: rgba(255,255,255,0.30); }
+
+/* ── Main ────────────────────────────────────────────────── */
+.main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg);
+}
+
+.conteudo {
+  padding: 2rem;
+  max-width: 1200px;
+}
+
+/* Menu do usuário */
+.userBtn {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; background: none; border: none;
+  cursor: pointer; font-family: var(--font);
+  padding: 8px; border-radius: var(--radius-sm);
+  transition: background 0.12s; text-align: left;
+}
+.userBtn:hover { background: rgba(255,255,255,0.06); }
+
+.userChevron {
+  font-size: 9px; color: rgba(255,255,255,0.30);
+  margin-left: auto; flex-shrink: 0;
+}
+
+.userMenu {
+  position: absolute;
+  left: 12px; right: 12px;
+  bottom: calc(100% + 6px);
+  z-index: 30;
+  background: #162038;
+  border: 0.5px solid rgba(255,255,255,0.10);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  margin: 0;
+  display: flex; flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+
+.userMenuItem {
+  padding: 8px 12px; background: none; border: none;
+  color: rgba(255,255,255,0.70); font-size: 12px;
+  font-family: var(--font); cursor: pointer;
+  border-radius: 6px; text-align: left;
+  transition: all 0.12s;
+}
+.userMenuItem:hover:not(:disabled) { background: rgba(255,255,255,0.08); color: #fff; }
+.userMenuItem:disabled { opacity: 0.5; cursor: not-allowed; }
+.userMenuSair { color: rgba(255,100,100,0.80); }
+.userMenuSair:hover { background: rgba(192,48,48,0.15) !important; color: #ff8080 !important; }
+.userMenuDivisor { border-top: 0.5px solid rgba(255,255,255,0.08); margin: 4px 0; }
+
+/* Modais do layout */
+.overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+  display: flex; align-items: center; justify-content: center; z-index: 200;
+}
+.modal {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.5rem;
+  width: 100%; max-width: 380px;
+  display: flex; flex-direction: column; gap: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+.modalTitulo { font-size: 16px; font-weight: 500; color: var(--text); }
+.campo { display: flex; flex-direction: column; gap: 5px; }
+.campo label { font-size: 12px; font-weight: 500; color: var(--text-2); }
+.campo input {
+  padding: 9px 12px; border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm); font-size: 13px;
+  color: var(--text); background: var(--bg);
+  font-family: var(--font); outline: none;
+}
+.campo input:focus { border-color: var(--accent); }
+.modalAcoes { display: flex; gap: 8px; }
+.btnSalvar {
+  padding: 9px 20px; background: var(--soma-blue); color: #fff;
+  border: none; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 500; font-family: var(--font);
+  cursor: pointer; transition: opacity 0.15s;
+}
+.btnSalvar:hover:not(:disabled) { opacity: 0.85; }
+.btnSalvar:disabled { opacity: 0.5; cursor: not-allowed; }
+.btnCancelar {
+  padding: 9px 16px; background: none;
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius-sm); font-size: 13px;
+  color: var(--text-2); font-family: var(--font); cursor: pointer;
+}
+.erro    { font-size: 12px; color: var(--red); }
+.sucesso { font-size: 12px; color: var(--green); }
+
+
+/* Topbar mobile e hambúrguer — escondidos no desktop */
+.topbarMobile { display: none; }
+.hamburguer { display: none; }
+.navBackdrop { display: none; }
+
+@media (max-width: 900px) {
+  /* O layout deixa de ser lado-a-lado */
+  .layout { flex-direction: column; height: auto; min-height: 100vh; overflow: visible; }
+
+  /* Topbar fixa no topo com o hambúrguer */
+  .topbarMobile {
+    display: flex; align-items: center; gap: 12px;
+    position: sticky; top: 0; z-index: 50;
+    background: var(--soma-blue); padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .hamburguer {
+    display: flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border: none; border-radius: 8px;
+    background: rgba(255,255,255,0.12); color: #fff;
+    font-size: 20px; cursor: pointer;
+  }
+  .logoMobile { height: 28px; }
+
+  /* Sidebar vira painel deslizante escondido à esquerda */
+  .sidebar {
+    position: fixed; top: 0; left: 0; z-index: 60;
+    height: 100vh; width: 260px;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: 4px 0 24px rgba(0,0,0,0.25);
+  }
+  .sidebarAberta { transform: translateX(0); }
+
+  /* Backdrop escuro quando o menu está aberto */
+  .navBackdrop {
+    display: block; position: fixed; inset: 0; z-index: 55;
+    background: rgba(0,0,0,0.45);
+  }
+
+  /* O conteúdo ocupa a largura toda */
+  .main { height: auto; overflow: visible; }
+  .conteudo { max-width: 100%; padding: 16px; }
+}
+
+/* Telas bem pequenas: sidebar quase full-width */
+@media (max-width: 420px) {
+  .sidebar { width: 82vw; }
+}
+
+/* ── Barra superior desktop com o sino ───────────────── */
+.topbarDesktop {
+  display: flex; justify-content: flex-end; align-items: center;
+  padding: 12px 24px 0;
+}
+.topbarSpacer { flex: 1; }
+
+@media (max-width: 900px) {
+  /* No mobile o sino já está na topbar mobile; esconde a do desktop */
+  .topbarDesktop { display: none; }
+}

@@ -1,0 +1,260 @@
+.page { max-width: 1100px; }
+.header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.25rem; }
+.title    { font-size: 20px; font-weight: 500; color: var(--text); }
+.subtitle { font-size: 12px; color: var(--text-3); margin-top: 3px; }
+.btnTriagem { padding: 8px 16px; background: none; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text-2); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.btnTriagem:hover { background: var(--bg); color: var(--text); }
+
+.buscaBox { display: flex; gap: 8px; margin-bottom: 1rem; }
+.buscaInput { flex: 1; padding: 9px 14px; border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 13px; color: var(--text); background: var(--surface); font-family: var(--font); outline: none; }
+.buscaInput:focus { border-color: var(--accent); }
+.btnBuscar { padding: 9px 16px; background: var(--purple-bg); border: 0.5px solid rgba(139,92,246,0.3); border-radius: var(--radius-sm); font-size: 13px; color: var(--purple); font-family: var(--font); cursor: pointer; white-space: nowrap; }
+.btnBuscar:hover:not(:disabled) { background: rgba(139,92,246,0.18); }
+.btnBuscar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.filtros { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.filtro { padding: 5px 12px; border: 0.5px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); font-size: 12px; color: var(--text-2); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.filtro:hover { background: var(--bg); }
+.filtroOn { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.sep { width: 1px; height: 20px; background: var(--border-md); margin: 0 4px; }
+.scoreLabel { font-size: 12px; color: var(--text-2); white-space: nowrap; }
+.scoreSlider { width: 100px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(300px,1fr)); gap: 10px; }
+.card { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1rem; display: flex; flex-direction: column; gap: 10px; }
+.cardTopo { display: flex; align-items: flex-start; gap: 8px; }
+.pos { font-size: 11px; color: var(--text-3); font-weight: 500; min-width: 20px; padding-top: 2px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--purple-bg); color: var(--purple); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; flex-shrink: 0; }
+.cardInfo { flex: 1; min-width: 0; }
+.cardNome  { display: block; font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cardArea  { display: block; font-size: 11px; color: var(--text-2); }
+.cardEmail { display: block; font-size: 10px; color: var(--text-3); }
+
+/* Score circular */
+.score { width: 48px; height: 48px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1.5px solid; flex-shrink: 0; position: relative; cursor: pointer; transition: transform 0.12s; }
+.score:hover { transform: scale(1.08); }
+.scoreNum      { font-size: 15px; font-weight: 600; line-height: 1; }
+.scoreLabelText { font-size: 8px; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7; }
+.scoreInfoBtn  { font-size: 9px; opacity: 0.5; line-height: 1; }
+.score_alto  { border-color: var(--green); background: var(--green-bg); } .score_alto  .scoreNum { color: var(--green); } .score_alto .scoreInfoBtn { color: var(--green); }
+.score_medio { border-color: var(--amber); background: var(--amber-bg); } .score_medio .scoreNum { color: var(--amber); } .score_medio .scoreInfoBtn { color: var(--amber); }
+.score_baixo { border-color: var(--red);   background: var(--red-bg);   } .score_baixo .scoreNum { color: var(--red);   } .score_baixo .scoreInfoBtn { color: var(--red); }
+.score_zero  { border-color: var(--border); background: var(--bg);      } .score_zero  .scoreNum { color: var(--text-3); }
+
+/* Skills */
+.skills { display: flex; flex-direction: column; gap: 5px; }
+.skillRow   { display: flex; align-items: center; gap: 6px; }
+.skillLabel { font-size: 10px; color: var(--text-2); width: 80px; flex-shrink: 0; }
+.skillBar   { flex: 1; height: 4px; background: var(--bg); border-radius: 100px; overflow: hidden; }
+.skillFill  { height: 100%; border-radius: 100px; }
+.skillVal   { font-size: 10px; width: 20px; text-align: right; font-family: var(--mono); }
+.fill_alto  { background: var(--green); }
+.fill_medio { background: var(--amber); }
+.fill_baixo { background: var(--red); }
+.fill_zero  { background: var(--border); }
+.num_alto  { color: var(--green); }
+.num_medio { color: var(--amber); }
+.num_baixo { color: var(--red); }
+.num_zero  { color: var(--text-3); }
+
+/* Legenda mini */
+.legendaMini { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0; }
+.legendaMiniItem { display: flex; align-items: center; gap: 4px; font-size: 10px; color: var(--text-3); }
+.legendaPonto { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+
+.perfil { font-size: 11px; color: var(--text-3); line-height: 1.5; font-style: italic; }
+
+.cardAcoes { display: flex; align-items: center; justify-content: space-between; padding-top: 6px; border-top: 0.5px solid var(--border); }
+.statusBadge { font-size: 10px; padding: 2px 8px; border-radius: 100px; font-weight: 500; }
+.status_novo      { background: var(--purple-bg); color: var(--purple); }
+.status_analisado { background: var(--amber-bg);  color: var(--amber);  }
+.status_aprovado  { background: var(--green-bg);  color: var(--green);  }
+.status_rejeitado { background: var(--red-bg);    color: var(--red);    }
+.status_convertido{ background: var(--bg);        color: var(--text-3); }
+
+.cardBotoes { display: flex; gap: 6px; align-items: center; }
+.btnVerFicha { padding: 5px 10px; background: var(--bg); border: 0.5px solid var(--border-md); border-radius: var(--radius-sm); font-size: 11px; color: var(--text-2); font-family: var(--font); cursor: pointer; transition: all 0.12s; }
+.btnVerFicha:hover { background: var(--surface); color: var(--text); }
+.btnConverter { padding: 5px 12px; background: var(--accent); color: var(--accent-fg); border: none; border-radius: var(--radius-sm); font-size: 12px; font-family: var(--font); cursor: pointer; transition: opacity 0.15s; }
+.btnConverter:hover { opacity: 0.85; }
+.btnDeletar { padding: 5px 8px; background: none; border: 0.5px solid var(--red-border); border-radius: var(--radius-sm); font-size: 12px; color: var(--red); cursor: pointer; transition: background 0.12s; }
+.btnDeletar:hover:not(:disabled) { background: var(--red-bg); }
+.btnDeletar:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.estado { font-size: 13px; color: var(--text-3); padding: 2rem 0; }
+
+/* ── Modal score centralizado ────────────────────── */
+.modalOverlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center; z-index: 200;
+}
+.scoreModal {
+  background: var(--surface); border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.5rem;
+  width: 100%; max-width: 380px;
+  display: flex; flex-direction: column; gap: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.14);
+}
+.scoreModalHeader { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.scoreModalTitulo { font-size: 15px; font-weight: 600; color: var(--text); }
+.scoreModalAtual  { font-size: 13px; color: var(--text-2); margin-top: 3px; }
+.scoreModalClose  { background: none; border: none; font-size: 16px; color: var(--text-3); cursor: pointer; flex-shrink: 0; }
+.scoreModalDesc   { font-size: 13px; color: var(--text-2); line-height: 1.65; }
+.scoreModalLegenda { display: flex; flex-direction: column; gap: 6px; background: var(--bg); border-radius: var(--radius-sm); padding: 10px 12px; }
+.scoreModalItem   { display: flex; align-items: center; gap: 8px; }
+.scoreModalRange  { font-size: 12px; font-weight: 600; color: var(--text-2); width: 36px; flex-shrink: 0; }
+.scoreModalLabel  { font-size: 12px; color: var(--text-3); }
+.scoreModalNota   { font-size: 12px; color: var(--text-3); line-height: 1.5; background: var(--accent-bg); padding: 8px 10px; border-radius: var(--radius-sm); border-left: 2px solid var(--accent); }
+.nivel_alto  { color: var(--green); font-weight: 500; }
+.nivel_medio { color: var(--amber); font-weight: 500; }
+.nivel_baixo { color: var(--red); font-weight: 500; }
+.nivel_zero  { color: var(--text-3); }
+
+/* ════════════════════════════════════════════════════
+   COLE NO FINAL de BancoTalentos.module.css
+   E TAMBÉM no final de ListaColaboradores.module.css
+   Wrapper do MiniDisc no card
+   ════════════════════════════════════════════════════ */
+
+.discWrap {
+  padding: 10px 0;
+  margin: 4px 0;
+  border-top: 0.5px solid var(--border, #E8E4DE);
+  border-bottom: 0.5px solid var(--border, #E8E4DE);
+}
+
+/* ── COLE NO FINAL de src/pages/talent/BancoTalentos.module.css ── */
+
+/* Cargo pretendido no card (destaque dourado) */
+.cardCargo {
+  display: inline-block; align-self: flex-start; margin: 3px 0;
+  font-size: 12px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 3px 10px; border-radius: 14px;
+}
+
+/* ── COLE NO FINAL de src/pages/talent/BancoTalentos.module.css ── */
+
+/* Cargo pretendido no card (destaque dourado) */
+.cardCargo {
+  display: inline-block; align-self: flex-start; margin: 3px 0;
+  font-size: 12px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 3px 10px; border-radius: 14px;
+}
+
+/* Status "contratado" (convertido) — verde */
+.status_convertido { background: #E8F5EE; color: #1A7A4A; }
+
+/* ── COLE NO FINAL de src/pages/talent/BancoTalentos.module.css ── */
+
+/* Cargo pretendido no card (destaque dourado) */
+.cardCargo {
+  display: inline-block; align-self: flex-start; margin: 3px 0;
+  font-size: 12px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 3px 10px; border-radius: 14px;
+}
+
+/* Status "contratado" (convertido) — verde */
+.status_convertido { background: #E8F5EE; color: #1A7A4A; }
+
+/* ── Ajustes mobile do banco de talentos ─────────────── */
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+  /* Busca ocupa largura total e some o divisor entre grupos de filtro */
+  .sep { display: none; }
+  .filtros { gap: 6px; }
+}
+
+/* ── Filtros secundários (setor + nível) ─────────────── */
+.filtrosSecundarios { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.selectFiltro {
+  padding: 8px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  background: var(--surface); cursor: pointer;
+}
+.selectFiltro:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+
+/* Contato WhatsApp no card */
+.cardWhatsapp {
+  display: inline-flex; align-items: center; gap: 4px; align-self: flex-start;
+  margin: 4px 0 0; padding: 5px 12px; border-radius: 14px;
+  background: #E8F9EF; color: #1A7A4A; font-size: 12px; font-weight: 600;
+  text-decoration: none; transition: background 0.12s;
+}
+.cardWhatsapp:hover { background: #D2F3E0; }
+
+@media (max-width: 640px) {
+  .filtrosSecundarios { flex-direction: column; }
+  .selectFiltro { width: 100%; }
+}
+
+/* ── COLE NO FINAL de src/pages/talent/BancoTalentos.module.css ── */
+
+/* Cargo pretendido no card (destaque dourado) */
+.cardCargo {
+  display: inline-block; align-self: flex-start; margin: 3px 0;
+  font-size: 12px; font-weight: 600; color: #B8973D;
+  background: #FBF7EC; padding: 3px 10px; border-radius: 14px;
+}
+
+/* Status "contratado" (convertido) — verde */
+.status_convertido { background: #E8F5EE; color: #1A7A4A; }
+
+/* ── Ajustes mobile do banco de talentos ─────────────── */
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+  /* Busca ocupa largura total e some o divisor entre grupos de filtro */
+  .sep { display: none; }
+  .filtros { gap: 6px; }
+}
+
+/* ── Filtros secundários (setor + nível) ─────────────── */
+.filtrosSecundarios { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.selectFiltro {
+  padding: 8px 12px; border: 0.5px solid var(--border-md); border-radius: 8px;
+  font-size: 13px; font-family: var(--font); color: var(--text);
+  background: var(--surface); cursor: pointer;
+}
+.selectFiltro:focus { outline: none; border-color: var(--accent-2, #B8973D); }
+
+/* Contato WhatsApp no card */
+.cardWhatsapp {
+  display: inline-flex; align-items: center; gap: 4px; align-self: flex-start;
+  margin: 4px 0 0; padding: 5px 12px; border-radius: 14px;
+  background: #E8F9EF; color: #1A7A4A; font-size: 12px; font-weight: 600;
+  text-decoration: none; transition: background 0.12s;
+}
+.cardWhatsapp:hover { background: #D2F3E0; }
+
+@media (max-width: 640px) {
+  .filtrosSecundarios { flex-direction: column; }
+  .selectFiltro { width: 100%; }
+}
+
+/* ── Classificação de destino no card ────────────────── */
+.badgeAprendiz {
+  font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 14px;
+  background: #EEF2FB; color: #2563EB; margin-left: 6px;
+}
+.classificacao {
+  margin-top: 10px; padding-top: 10px; border-top: 0.5px solid var(--border);
+}
+.classifLabel { font-size: 11px; color: var(--text-3); display: block; margin-bottom: 6px; }
+.classifBotoes { display: flex; flex-wrap: wrap; gap: 6px; }
+.classifBotoes button {
+  font-size: 12px; padding: 6px 12px; border-radius: 8px; cursor: pointer;
+  font-family: var(--font); border: 0.5px solid var(--border-md); background: var(--surface);
+  transition: all 0.12s;
+}
+.btnBanco:hover     { background: #F3EEF9; border-color: #7C3AED; color: #7C3AED; }
+.btnAprendiz:hover  { background: #EEF2FB; border-color: #2563EB; color: #2563EB; }
+.btnConverter:hover { background: #E8F5EE; border-color: #1A7A4A; color: #1A7A4A; }
+.btnRejeitar:hover  { background: #FBECEC; border-color: #C03030; color: #C03030; }
+
+/* ── COLE NO FINAL de BancoTalentos.module.css ───────────────────── */
+.cardData { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--text-2); }
+.cardDataRel { color: var(--text-3); }
+
+.btnRetorno { width: 100%; padding: 7px 10px; border-radius: var(--radius-sm); border: 0.5px dashed var(--border-md); background: transparent; color: var(--text-2); font-size: 11px; font-family: var(--font); cursor: pointer; text-align: left; transition: all 0.12s; }
+.btnRetorno:hover { background: var(--bg); }
+.btnRetornoOk { border: 0.5px solid var(--green); background: var(--green-bg); color: var(--green); font-weight: 500; }
+.btnRetornoAtraso { border: 0.5px solid var(--amber); background: var(--amber-bg); color: var(--amber); font-weight: 500; }
